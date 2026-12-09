@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T10:01:28.529969+09:00",
+ "generated_at": "2026-12-09T21:40:34.047527+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -61,38 +61,592 @@
  "errors": [],
  "items": [
   {
+   "title": "Nvidia と低迷しているハイテク株を取り除くと、S&P 500 は今四半期は実際に良好に見える",
+   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
+   "summary": "S&P 500のハイテクセクターは、Nvidiaに対する監視、チップ密輸、AI貿易の拡大を受けて、今四半期急落した",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T21:28:00+09:00",
+   "lang": "en",
+   "title_orig": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
+  },
+  {
+   "title": "FRB決定日にダウとS&P 500が「死のクロス」ウォッチに入る理由",
+   "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
+   "summary": "さらに、マイケル・バーリー氏がサイバーセキュリティ勝者2名に賭ける理由や、相続したIRAで30万ドルの住宅ローンを完済するにはいくらかかるのかについても説明します。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T21:27:00+09:00",
+   "lang": "en",
+   "title_orig": "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day"
+  },
+  {
+   "title": "ジェイミー・ダイモン氏とデビッド・ソロモン氏、ホワイトハウスのAIセキュリティ会議に出席",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "summary": "ホワイトハウスのAIセキュリティラウンドテーブルには、JPモルガン・チェース、ゴールドマン・サックス、IBMのCEOらがJD・バンス氏とジェイ・クレイトン氏に参加する予定だ。",
+   "source": "CNBC",
+   "category": "海外金融",
+   "published": "2026-12-09T21:26:13+09:00",
+   "lang": "en",
+   "title_orig": "Jamie Dimon, David Solomon to attend White House AI security meeting"
+  },
+  {
+   "title": "メルローズ、アドベントからの114億4000万ドルの買収提案を検討",
+   "link": "https://www.wsj.com/business/melrose-considering-11-44-billion-takeover-proposal-from-advent-4ae9ae18?mod=rss_markets_main",
+   "summary": "航空宇宙・防衛事業の株価は、プライベートエクイティグループのアドベント率いる企業連合からの買収提案を受けて２２％上昇した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T21:20:00+09:00",
+   "lang": "en",
+   "title_orig": "Melrose Considering $11.44 Billion Takeover Proposal From Advent"
+  },
+  {
+   "title": "夫の家族は祖母の遺言から私たちを切り離し、私たちを神隠しにしました。どうすれば正義を手に入れることができるでしょうか？",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "summary": "「なぜお金を受け取らなかったのか叔父にメールで尋ねてみましたが、彼は電話もメールも返してくれませんでした。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T21:15:00+09:00",
+   "lang": "en",
+   "title_orig": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?"
+  },
+  {
+   "title": "エネルギーと公共事業のまとめ: マーケットトーク",
+   "link": "https://www.wsj.com/business/energy-utilities-roundup-market-talk-c640c8db?mod=rss_markets_main",
+   "summary": "エネルギーと公益事業をカバーする最新のマーケット トークで、サントス、振幅エネルギー、ペトロナスなどに関する洞察を見つけてください。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T21:05:00+09:00",
+   "lang": "en",
+   "title_orig": "Energy & Utilities Roundup: Market Talk"
+  },
+  {
+   "title": "ヘルスケアのまとめ: マーケットトーク",
+   "link": "https://www.wsj.com/business/health-care-roundup-market-talk-62a79198?mod=rss_markets_main",
+   "summary": "ヘルスケアをカバーする最新のマーケット トークで、イプセン、ロイヤル フィリップス、シーメンス ヘルスニアーズなどに関する洞察を見つけてください。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T20:55:00+09:00",
+   "lang": "en",
+   "title_orig": "Health Care Roundup: Market Talk"
+  },
+  {
+   "title": "基本的な材料のまとめ: マーケットトーク",
+   "link": "https://www.wsj.com/business/basic-materials-roundup-market-talk-8c4e4899?mod=rss_markets_main",
+   "summary": "Basic Materials をカバーする最新の Market Talks で、Rio Tinto、Bathurst Resources などに関する洞察を見つけてください。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T20:51:00+09:00",
+   "lang": "en",
+   "title_orig": "Basic Materials Roundup: Market Talk"
+  },
+  {
+   "title": "消費減税、自民が１１日の採決提案　立民拒否、１週間延長論",
+   "link": "https://www.jiji.com/jc/article?k=2026120901152&g=pol&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-09T20:46:00+09:00"
+  },
+  {
+   "title": "自動車と交通機関のまとめ: マーケットトーク",
+   "link": "https://www.wsj.com/business/auto-transport-roundup-market-talk-e53f8d57?mod=rss_markets_main",
+   "summary": "自動車と交通をカバーする最新のマーケット トークで、フォルクスワーゲン、テスラなどに関する洞察を見つけてください。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T20:46:00+09:00",
+   "lang": "en",
+   "title_orig": "Auto & Transport Roundup: Market Talk"
+  },
+  {
+   "title": "金融サービスのまとめ: マーケットトーク",
+   "link": "https://www.wsj.com/business/financial-services-roundup-market-talk-3e6a4ae0?mod=rss_markets_main",
+   "summary": "金融サービスをカバーする最新のマーケットトークで、アリアンツ、UBS グループなどに関する洞察を見つけてください。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T20:42:00+09:00",
+   "lang": "en",
+   "title_orig": "Financial Services Roundup: Market Talk"
+  },
+  {
+   "title": "空港で障害 宅配便など遅れる恐れ",
+   "link": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T20:41:12+09:00"
+  },
+  {
+   "title": "イスラエルのアイゼンコット、最後の土壇場で連立交渉に臨む",
+   "link": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1",
+   "summary": "首相候補は新政権樹立のための木曜日の投票前に超正統派政党との合意を目指す",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T20:34:17+09:00",
+   "lang": "en",
+   "title_orig": "Israel’s Eisenkot locked in last-ditch coalition talks"
+  },
+  {
+   "title": "中央銀行当局者の予測に手がかりを求める",
+   "link": "https://www.wsj.com/finance/investing/seeking-clues-in-the-projections-of-central-bank-officials-519071dd?mod=rss_markets_main",
+   "summary": "投資、資産管理ビジネスなどに関する最高の分析と洞察の一部。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T20:31:00+09:00",
+   "lang": "en",
+   "title_orig": "Seeking Clues in the Projections of Central-Bank Officials"
+  },
+  {
+   "title": "この成功したインデックスは再度実行される予定です",
+   "link": "https://www.wsj.com/finance/stocks/this-successful-index-is-due-for-another-run-1bdecd87?mod=rss_markets_main",
+   "summary": "さらに、中途半端なFRB利上げの準備をしましょう",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-09T20:28:00+09:00",
+   "lang": "en",
+   "title_orig": "This Successful Index Is Due for Another Run"
+  },
+  {
+   "title": "サイバーセキュリティ株は絶好調の年を迎えている。マイケル・バリーが最大の勝者 2 人に賭ける理由は次のとおりです。",
+   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
+   "summary": "著名な投資家は、量子論以降の懸念はサイバーセキュリティ銘柄にとってもそれほど大きくないかもしれないと語る。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T20:24:00+09:00",
+   "lang": "en",
+   "title_orig": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners."
+  },
+  {
+   "title": "私は 55 歳で、85 万ドルの IRA を相続し、5.5% で 30 万ドルの住宅ローンを抱えています。住宅ローンは返済すべきでしょうか?",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "summary": "「これは贅沢な問題だとわかっていますが、この機会を無駄にしたくありません。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T20:15:00+09:00",
+   "lang": "en",
+   "title_orig": "I’m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?"
+  },
+  {
+   "title": "Microsoft は 200,000 人の従業員に対して 100 万人の AI エージェントを実行しています。そのセキュリティ責任者は、最先端の AI 研究所はサイバーセキュリティの戦いに勝つことはできないと述べています。",
+   "link": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e?mod=mw_rss_topstories",
+   "summary": "Microsoft のサイバーセキュリティ担当幹部によると、フロンティアの人工知能研究所はサイバーセキュリティで勝つことはできない。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T20:08:00+09:00",
+   "lang": "en",
+   "title_orig": "Microsoft runs 1 million AI agents against 200,000 employees. Its security chief says frontier AI labs won’t win the cybersecurity battle."
+  },
+  {
+   "title": "クロマグロ漁獲枠拡大 安くなる?",
+   "link": "https://news.yahoo.co.jp/pickup/6605634?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T20:05:57+09:00"
+  },
+  {
+   "title": "Nvidia の遅れていた第 10 四半期の締め切りは今日です。問題は次のとおりです。",
+   "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
+   "summary": "Nvidiaが水曜日の第10-Q提出期限を守らなかったら、同社は違反とみなされるだろうと専門家が言う",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T20:00:00+09:00",
+   "lang": "en",
+   "title_orig": "Nvidia’s delayed 10-Q is due today. Here’s what’s at stake."
+  },
+  {
+   "title": "都の税収5千億円→地方に配分で格差是正？　子育て支援への影響は",
+   "link": "https://www.asahi.com/articles/ASVD92GPPVD9OXIE01PM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T19:59:03+09:00"
+  },
+  {
+   "title": "JALとANAのシステム障害が復旧",
+   "link": "https://news.yahoo.co.jp/pickup/6605630?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T19:24:21+09:00"
+  },
+  {
+   "title": "私は 68 歳で、退職し、年間 98,000 ドルで暮らしています。 40万ドルの一括和解金で税金で死ぬことになるでしょうか？",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "summary": "「税金の支払いに役立つかもしれない貯蓄があったにもかかわらず、私は従来のIRAをRoth IRAに変換していません。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-09T19:15:00+09:00",
+   "lang": "en",
+   "title_orig": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?"
+  },
+  {
+   "title": "【ふるさと納税が変わる！お得はどうなる？】返礼品が少しずつ減る？2026年改正の影響／プロが選ぶ本当にいい返礼品／ウエンツと藤本は何を選ぶ？／ワンストップ特例制度とは【ウエンツ瑛士のマネーファーム】 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967175?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "エンツ瑛士が視聴者目線でマネーの「育て方」を学ぶ教育バラエティ「マネーファーム」。今回のテーマは「ルール改正で\"お得”はどうなる？2026年ふるさと納税・新常識」です。ゲストは“ふるさと納税のプロ”…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T19:00:00+09:00"
+  },
+  {
+   "title": "FRBの決定を前に米国ハイテク株は圧迫される",
+   "link": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1",
+   "summary": "投資家がNVIDIAの遅れた四半期報告書の締め切りを待つ中、ナスダック先物は下落",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T18:55:32+09:00",
+   "lang": "en",
+   "title_orig": "US tech stocks under pressure ahead of Fed decision"
+  },
+  {
+   "title": "「年収の壁」対策で支援金を1人最大年2万円加算　政府方針",
+   "link": "https://www.asahi.com/articles/ASVD9326PVD9ULFA015M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T18:53:52+09:00"
+  },
+  {
+   "title": "「臨海地下鉄」計画推進へ中央区など集会　専門家「鉄道過疎解消を」",
+   "link": "https://www.asahi.com/articles/ASVD92T7XVD9OXIE00YM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T18:45:57+09:00"
+  },
+  {
+   "title": "いなば猫用フード かび毒を検出",
+   "link": "https://news.yahoo.co.jp/pickup/6605626?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T18:39:04+09:00"
+  },
+  {
+   "title": "中小企業向けの退職金共済、加入対象拡大へ　業種問わず300人以下",
+   "link": "https://www.asahi.com/articles/ASVD9312DVD9ULFA02TM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T18:30:00+09:00"
+  },
+  {
+   "title": "サウジアラビアのキングダムタワーをフーシ派が攻撃、13人負傷",
+   "link": "https://www.ft.com/content/298561c9-fad6-4261-b1d1-c019af1936fc?syn-25a6b1a6=1",
+   "summary": "ストライキはリヤド中心部の高層ビルをターゲットにした最新のもの",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T18:09:27+09:00",
+   "lang": "en",
+   "title_orig": "Houthi attack on Saudi Arabia’s Kingdom Tower injures 13"
+  },
+  {
+   "title": "勤務時間外の連絡にルール　「つながらない権利」法律に位置づけへ",
+   "link": "https://www.asahi.com/articles/ASVD92T3MVD9ULFA02RM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T18:00:56+09:00"
+  },
+  {
+   "title": "防衛省、財投初要求９５億円　産業基盤強化に活用へ",
+   "link": "https://www.jiji.com/jc/article?k=2026120901105&g=pol&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-09T17:57:00+09:00"
+  },
+  {
+   "title": "企業の事業再編を促す税制新設へ　売却益の課税、８割繰り延べ―政府・与党",
+   "link": "https://www.jiji.com/jc/article?k=2026120901062&g=pol&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-09T17:34:00+09:00"
+  },
+  {
+   "title": "東北放送など3局、県境越えて経営統合へ　ローカル局はどう変わる？",
+   "link": "https://www.asahi.com/articles/ASVD92FRVVD9UCVL038M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T17:30:00+09:00"
+  },
+  {
+   "title": "【舞台裏】大手PR会社ベクトルの西江社長が突然の退任､多額の借金問題で､支援者だった会長が突き付けた｢三行半｣ | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966957?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "PR会社大手ベクトルの創業者で、PR業界では「天才経営者」との呼び声も高かった西江肇司社長が、12月9日、突然辞任した。プレスリリースでは「一身上の都合により」「辞任を申し出た」としているが、その実…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T17:30:00+09:00"
+  },
+  {
+   "title": "三井物産の社長に山口専務が昇格へ　初めてのエネルギー部門出身",
+   "link": "https://www.asahi.com/articles/ASVD92JHVVD9ULFA00GM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T17:06:10+09:00"
+  },
+  {
+   "title": "今年の「○○とは」グーグル検索、急上昇トップはプログラミング言語",
+   "link": "https://www.asahi.com/articles/ASVD87RWXVD8ULFA029M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T17:01:00+09:00"
+  },
+  {
+   "title": "東電、資本提携で大手商社参画の枠組み模索　提携交渉前進への布石か",
+   "link": "https://www.asahi.com/articles/ASVD83V35VD8ULFA014M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T17:00:00+09:00"
+  },
+  {
+   "title": "石炭王のプライベートジェットに資金を提供した税制",
+   "link": "https://www.ft.com/content/b07b7109-424e-4886-a457-f5fe7e4db576?syn-25a6b1a6=1",
+   "summary": "インドネシアの閣僚2人が就任前に大実業家の脱税疑惑に関与していたことが文書で明らかになった",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T16:59:01+09:00",
+   "lang": "en",
+   "title_orig": "The tax scheme that funded a coal baron’s private jets"
+  },
+  {
+   "title": "道頓堀のグリコ看板、ランナーが白いシルエットに　巨大幕に覆われる",
+   "link": "https://www.asahi.com/articles/ASVD925N6VD9PLFA004M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T16:07:53+09:00"
+  },
+  {
+   "title": "規模も件数も昔と桁違いのLBOローン「ファンドで」あおぞら銀社長",
+   "link": "https://www.asahi.com/articles/ASVD84F94VD8ULFA027M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T16:00:00+09:00"
+  },
+  {
+   "title": "高級シェア別荘「NOT A HOTEL」上場、株価は一時急落",
+   "link": "https://www.asahi.com/articles/ASVD81348VD8ULFA006M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T15:42:50+09:00"
+  },
+  {
+   "title": "半導体展示会「セミコン」50回目　AI特需いつまで、日本の勝機は",
+   "link": "https://www.asahi.com/articles/ASVD91QJ2VD9ULFA00WM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T15:30:00+09:00"
+  },
+  {
+   "title": "中国がエヌビディアの半導体を手に入れたカラクリ　ソフトバンクグループも東南アジアのデータセンターに巨額投資 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967064?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "アメリカは長年にわたり、中国への高性能なAI半導体の販売を禁止してきた。最先端AIの開発スピードを鈍らせるのが狙いだ。しかし、中国政府を牽制しようとしたこの輸出規制は、皮肉にも東南アジアの一部地域を…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T15:00:00+09:00"
+  },
+  {
+   "title": "｢高市首相はハト派に転向したのか｣防衛族は怒り心頭… 防衛費と消費税の板挟みで決断できぬ\"パワフル女性宰相\"の迷走 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967126?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "消費税減税と衆院定数削減の関連法案でせめぎ合いが続く臨時国会。その裏で混迷を極めているのが｢防衛費増額｣問題です。財源確保の難題や外圧が絡む中､高市首相の決断が日本の針路を左右します。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T14:45:00+09:00"
+  },
+  {
+   "title": "生保の破綻に備えた契約者保護機構、政府補助を恒久化へ　財源も拡充",
+   "link": "https://www.asahi.com/articles/ASVD91JGCVD9ULFA004M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T14:13:15+09:00"
+  },
+  {
+   "title": "チャイナショック2.0が世界貿易を揺るがす",
+   "link": "https://www.ft.com/content/259dcf79-0aec-476c-8e47-1283e2894ee5?syn-25a6b1a6=1",
+   "summary": "西側生産者の優位性は終わりを迎えた",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T14:00:24+09:00",
+   "lang": "en",
+   "title_orig": "China shock 2.0 is shaking global trade"
+  },
+  {
+   "title": "若者の経済的絶望が悪用されている",
+   "link": "https://www.ft.com/content/c1bf71b0-14a0-41da-87c8-cd789648538e?syn-25a6b1a6=1",
+   "summary": "金融リテラシーの低下と略奪的な商品により、経済安全への従来のルートから締め出された若い投資家が脅かされている",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T14:00:24+09:00",
+   "lang": "en",
+   "title_orig": "Young people’s financial desperation is being exploited"
+  },
+  {
+   "title": "トランプメディアグループの25億ドルのビットコイン賭けが仮想通貨価格の急落で解明される",
+   "link": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1",
+   "summary": "仮想通貨の急落により同社のバランスシートが圧迫され、複数のマージンコールが発生している",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T14:00:13+09:00",
+   "lang": "en",
+   "title_orig": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet"
+  },
+  {
+   "title": "投資家が政治的反発を懸念する中、ポリマーケットの10億ドルの資金調達は持ちこたえた",
+   "link": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1",
+   "summary": "米民主党がこの分野の取り締まりを約束する中、予測市場運営会社はライバルのカルシに後れをとっている",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-09T14:00:06+09:00",
+   "lang": "en",
+   "title_orig": "Polymarket’s $1bn fundraising held up as investors fret over political backlash"
+  },
+  {
+   "title": "三井住友信託銀 5年ルール廃止へ",
+   "link": "https://news.yahoo.co.jp/pickup/6605584?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T13:57:50+09:00"
+  },
+  {
+   "title": "男同士の恋から風俗まで…Netflix『ハニートラップ』きわどい演出に賛否も一気見されるワケ､TBS藤井健太郎が破った\"ドッキリの限界\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967077?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "Netflixで話題沸騰中のバラエティ『ハニートラップ』が､人の心をもてあそぶようなきわどい演出のドッキリ企画で賛否両論を巻き起こしています。地上波の手法をNetflix配信に持ち込み､現代エンタメ…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "title": "国庫短期証券（第1424回）の入札結果",
+   "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-09T12:30:00+09:00"
+  },
+  {
+   "title": "「闇ジビエ」横行 業界団体も懸念",
+   "link": "https://news.yahoo.co.jp/pickup/6605577?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T12:29:31+09:00"
+  },
+  {
+   "title": "「都市油田」のペットボトルは経済安保にも　再ボトル化の国産技術",
+   "link": "https://www.asahi.com/articles/ASVD424MCVD4UTFL00MM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-09T12:00:00+09:00"
+  },
+  {
+   "title": "1日15秒で《自分の心が丸裸》に…｢日付＋時間＋今の状態｣を書き込むだけ\"15秒ジャーナリング\"の侮れない効能 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966733?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "｢書く習慣が身につかない｣｢毎日忙しくて時間がない｣――そんな悩みを持つ人にぴったりなのが､たった15秒で心と頭を整理できる｢15秒ジャーナリング｣です。日付と時間､そして今の状態をひと言だけ記録す…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T12:00:00+09:00"
+  },
+  {
+   "title": "《宮城の山中で2遺体発見》SNSの｢死にたい｣に見知らぬ人が近づく…座間事件､20年以上前の｢ネット心中｣から続く深い闇 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966947?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "SNSや匿名掲示板に書き込まれた｢死にたい｣という声に､見知らぬ人が近づく――。11月27日､宮城県の山中で女子高校生ら2人の遺体が見つかった事件も､ネット上のやりとりが接点になったと報じられていま…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T11:45:00+09:00"
+  },
+  {
+   "title": "｢スマホが普及しても駅や公園の時計はなぜ減らない？｣大手3社が寡占する特異市場でシチズンが放つ新たな一手 | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966508?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "スマートフォン全盛の今でも､公園や駅に設備時計が増え続けている理由をご存じでしょうか？特異な寡占市場に挑む新製品の登場と戦略をご紹介します。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T11:30:00+09:00"
+  },
+  {
+   "title": "関税・外国為替等審議会　関税分科会（令和8年11月6日開催）議事録",
+   "link": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-09T11:30:00+09:00"
+  },
+  {
+   "title": "ジェンセン・ファンの注目が米中テクノロジー競争の大きな変化を隠す",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "summary": "CSISによると、中国は2019年から2024年までに米国の5倍を超える5兆ドル以上を産業政策に支出した。",
+   "source": "CNBC",
+   "category": "海外金融",
+   "published": "2026-12-09T11:19:47+09:00",
+   "lang": "en",
+   "title_orig": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
+  },
+  {
+   "title": "攻撃型ドローン､自律型戦闘機､無人艦艇､ミサイル､衛星…米防衛技術企業へ大量の資金流入　業界再編加速の見通し | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967082?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "米シリコンバレーから防衛技術企業への投資が急増し､合併や再編が加速しています。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T11:00:00+09:00"
+  },
+  {
+   "title": "｢加賀百万石｣は不作の年でも｢百万石｣！　なぜ名前として成立する……？　土地にまつわる面白い歴史 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966075?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "｢加賀百万石｣と聞くとお殿様の蔵に山積みの米俵を思い浮かべますが､その真の意味をご存じですか？実は｢石高｣という数字には､田んぼだけでなく麦畑までもが米換算で含まれていました。当時の暮らしや税制度の…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T11:00:00+09:00"
+  },
+  {
+   "title": "江東区に巨大DC計画 住民ら不安",
+   "link": "https://news.yahoo.co.jp/pickup/6605555?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-09T10:40:19+09:00"
+  },
+  {
+   "title": "国庫短期証券（第1426回）の発行予定額等",
+   "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-09T10:20:00+09:00"
+  },
+  {
+   "title": "国庫短期証券（第1424回）の入札発行",
+   "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-09T10:20:00+09:00"
+  },
+  {
+   "title": "なぜ｢要領のいい人｣より｢不器用な人｣のほうが信頼されるのか？　人気家系ラーメン店主が語る《成長する人》の本質 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966162?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "効率やタイパ重視が当たり前となった現代。けれど､｢無駄｣を恐れ遠回りを避けるほど､大切なものを積み上げられなくなっていませんか？",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-09T10:00:00+09:00"
+  },
+  {
    "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
    "link": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
    "summary": "",
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-09T10:00:00+09:00"
-  },
-  {
-   "title": "ファミマの靴下 なぜ47都道府県別",
-   "link": "https://news.yahoo.co.jp/pickup/6605549?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-09T09:49:45+09:00"
-  },
-  {
-   "title": "高級シェア別荘「NOT A HOTEL」上場、初日は株価急落",
-   "link": "https://www.asahi.com/articles/ASVD81348VD8ULFA006M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-09T09:45:51+09:00"
-  },
-  {
-   "title": "私の兄は、私の目の前で、病院で瀕死の母親から55万ドルを盗みました。こんなことが起こらないでください。",
-   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "summary": "「彼は黒いスーツを着た男性と一緒にいて、彼女に書類に署名するよう求めていました。」",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T09:31:00+09:00",
-   "lang": "en",
-   "title_orig": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you."
   },
   {
    "title": "アメリカの金融ジャーナリストが提言！　貪欲がいきすぎた世界をただすために金利に上限を設けることの効果とは　 | ライフ | 東洋経済オンライン",
@@ -119,58 +673,12 @@
    "published": "2026-12-09T09:00:00+09:00"
   },
   {
-   "title": "AIによる株式市場への影響は見た目よりもさらに深刻",
-   "link": "https://www.wsj.com/finance/stocks/the-ai-drag-on-the-stock-market-is-even-worse-than-it-looks-03976bb0?mod=rss_markets_main",
-   "summary": "数カ月以内に、最も人気のあるAI関連株の多くは価値を半分近く失った。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T09:00:00+09:00",
-   "lang": "en",
-   "title_orig": "The AI Drag on the Stock Market Is Even Worse Than It Looks"
-  },
-  {
-   "title": "子のXmasプレゼント交換 悩む親",
-   "link": "https://news.yahoo.co.jp/pickup/6605545?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-09T08:57:10+09:00"
-  },
-  {
-   "title": "ルルレモンはさらなるリセットを見つめている：「私たちの最愛のアイコンが古くなった」",
-   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "summary": "ヨガウェアメーカーである同社は、「サイバーファイブ期間中の販売傾向の鈍化」を理由に、通期予想を下方修正した。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T08:55:00+09:00",
-   "lang": "en",
-   "title_orig": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’"
-  },
-  {
-   "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-   "link": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-09T08:52:03+09:00"
-  },
-  {
    "title": "マネーストック（11月）",
    "link": "http://www.boj.or.jp/statistics/money/ms/ms2611.pdf",
    "summary": "",
    "source": "日本銀行",
    "category": "公的機関",
    "published": "2026-12-09T08:50:00+09:00"
-  },
-  {
-   "title": "ジェンセン・ファンの注目が米中テクノロジー競争の大きな変化を隠す",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "summary": "CSISによると、中国は2019年から2024年までに米国の5倍を超える5兆ドル以上を産業政策に支出した。",
-   "source": "CNBC",
-   "category": "海外金融",
-   "published": "2026-12-09T08:41:07+09:00",
-   "lang": "en",
-   "title_orig": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race"
   },
   {
    "title": "｢女性1人では泊まれない｣時代から一変…温泉旅館が\"ひとり客\"を歓迎するようになった納得の理由 | ライフ | 東洋経済オンライン",
@@ -181,140 +689,12 @@
    "published": "2026-12-09T08:30:00+09:00"
   },
   {
-   "title": "事業売却益 税8割繰り延べ容認へ",
-   "link": "https://news.yahoo.co.jp/pickup/6605542?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-09T08:22:01+09:00"
-  },
-  {
-   "title": "アナリストによると、スペースXとの合併が検討対象外となったため、テスラの株価はさらに26％下落する可能性がある",
-   "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-   "summary": "テスラはスペースXとの交渉が打ち切られて以来、時価総額を1800億ドル以上削減した。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T08:15:00+09:00",
-   "lang": "en",
-   "title_orig": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says"
-  },
-  {
    "title": "【2027年1月から開始】｢こどもNISA｣って大人のNISAと何が違うの？→親が誤解しがちな3つの落とし穴 | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/966544?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "summary": "2027年から始まる｢こどもNISA｣は､0〜17歳の子ども名義で資産運用ができる新たな非課税制度です。教育資金の準備や金融リテラシー向上に役立つ一方で､引き出し制限やリスクへの懸念も。大人のNIS…",
    "source": "東洋経済オンライン",
    "category": "経済専門メディア",
    "published": "2026-12-09T08:00:00+09:00"
-  },
-  {
-   "title": "円高は日本の国内所得者に有利と見られる",
-   "link": "https://www.wsj.com/finance/currencies/aussie-dollar-down-but-not-out-as-rba-looms-f47bd335?mod=rss_markets_main",
-   "summary": "T・ロウ・プライス氏は、日米の金利差が縮小するにつれ、2027年まで円高が進むはずだと述べた。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T07:57:00+09:00",
-   "lang": "en",
-   "title_orig": "Stronger Yen Seen Favoring Japan’s Domestic Earners"
-  },
-  {
-   "title": "米共和党、つなぎ予算発表　政府閉鎖回避で採決へ",
-   "link": "https://www.jiji.com/jc/article?k=2026120900327&g=int&m=rss",
-   "summary": "",
-   "source": "時事通信",
-   "category": "報道機関",
-   "published": "2026-12-09T07:53:00+09:00"
-  },
-  {
-   "title": "｢売れると一枚ずつ服を着せていく｣⋯小池栄子､MEGUMIを育てた野田義治氏が晩年に水着を封印した理由《80歳で逝去》 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967004?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "グラビアアイドルを単なる\"水着モデル\"にとどめず､多くのスター女優を育て上げた仕掛け人･野田義治氏が逝去。彼の独自の売り出し戦略と､グラビアを巡る時代の大きな変化とは？",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T07:50:00+09:00"
-  },
-  {
-   "title": "トランプ大統領の広報部長、新年に辞任へ",
-   "link": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1",
-   "summary": "スティーブン・チャン氏、中間選挙で共和党が大敗した数週間後に辞任を発表",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-09T07:47:19+09:00",
-   "lang": "en",
-   "title_orig": "Trump’s communications director to step down in new year"
-  },
-  {
-   "title": "朝ドラ《ブラッサム》では美談に？宇野千代が｢大金を握りしめて｣岩国の母のもとに帰った\"驚きの理由\" | キャリア・教育 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966641?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "朝ドラ｢ブラッサム｣では､東京で小説の原稿料を手にした珠が岩国に戻り､作家として生きる迷いを母に相談するシーンが描かれました。しかし実際に岩国に戻る目的は違ったようです。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T07:45:00+09:00"
-  },
-  {
-   "title": "かつて《下請け》だった町に年間100万人超が訪れる…夜ドラ『青の花 器の森』の舞台地､長崎の小さな町が遂げた大変貌 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966500?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "NHK夜ドラ『青の花 器の森』の舞台､長崎県波佐見町。かつて苦境にあったこの町は､今や100万人超が訪れる人気観光地へ変貌しました。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T07:30:00+09:00"
-  },
-  {
-   "title": "マイクロンは歴史的な自社株買いの準備を進めているが「誰も信じていない」とアナリストが語る",
-   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "summary": "メリウスのアナリスト、ベン・ライツェス氏によると、マイクロンの評価額は今後2年間で80％上昇する可能性があるという。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T07:26:00+09:00",
-   "lang": "en",
-   "title_orig": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says"
-  },
-  {
-   "title": "SpaceX株の新しいバッチがまもなく市場に登場します。次回のロックアップの有効期限について知っておくべきことは次のとおりです。",
-   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "summary": "火曜日には数億株のスペースX株が取引解禁される予定だが、ある関係者によると、株価下落により売りが制限される可能性があるという。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T07:24:00+09:00",
-   "lang": "en",
-   "title_orig": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration."
-  },
-  {
-   "title": "司法省はNVIDIAチップを中国に密輸したとして3人を起訴。彼らは誰もその会社で働いていません。",
-   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "summary": "この動きは、シリコンバレー、ウォール街、ワシントンD.C.が何週間も米国の輸出管理規則に違反した可能性がある人物に注目している中で行われた。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T07:20:00+09:00",
-   "lang": "en",
-   "title_orig": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company."
-  },
-  {
-   "title": "Nvidia と低迷しているハイテク株を取り除くと、S&P 500 は今四半期は実際に良好に見える",
-   "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-   "summary": "S&P 500のハイテクセクターは、Nvidiaに対する監視、チップ密輸、AI貿易の拡大を受けて、今四半期急落した",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T07:16:00+09:00",
-   "lang": "en",
-   "title_orig": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter"
-  },
-  {
-   "title": "24時間ジムが《築114年の医院》を改装したカフェに1日250人…｢照明がダンベル｣｢ギルティフリー｣な店《本当の狙い》 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966849?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "急成長を遂げる24時間ジム｢フィットイージー｣が､本社敷地内で築114年の歴史的建造物をカフェへとリノベーション。健康志向と美味しさを両立した独自メニューや､運動後の理想的な食事空間を実現しています…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T07:15:00+09:00"
-  },
-  {
-   "title": "投資家は連邦準備理事会の金利決定を前に不安を抱いている。これらのグラフはその理由を示しています。",
-   "link": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6?mod=mw_rss_topstories",
-   "summary": "火曜日に株価は上昇したが、その内部を見てみると、なぜこの上昇がそれほど暫定的に見えるのかがわかる。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-09T07:06:00+09:00",
-   "lang": "en",
-   "title_orig": "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why."
   },
   {
    "title": "与党「逆転可決」の構え　委員会軽視と野党批判―消費減税法案",
@@ -325,14 +705,6 @@
    "published": "2026-12-09T07:05:00+09:00"
   },
   {
-   "title": "｢カリカリ｣｢ホクホク｣…あなたは何派？ 人気チェーン比較で見えたポテトの\"食感\"最前線　ハインツが仕掛ける｢衣系｣の勝算 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966432?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "ハンバーガーの脇役から､今や独自のブームを巻き起こしているフライドポテト。専門店の登場や多様な食感･風味の追求､家庭用商品の進化といった動きが市場を熱くしています。主役へと進化する\"ポテト\"の魅力､…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T07:00:00+09:00"
-  },
-  {
    "title": "AIを使って成果を出した若手、そのまま昇進させて大丈夫か？――真の実力を見抜く「1つの質問」",
    "link": "https://www.itmedia.co.jp/business/articles/2612/09/news005.html",
    "summary": "AIを活用して効率的に成果を出す若手が増えてきた。しかし、答えが用意されていない仕事で成果を出すためには、現場での経験が必要となるケースも多い。企業は、昇進後も成果を出せる社員を育てるために、どうすればいいのか。",
@@ -341,146 +713,12 @@
    "published": "2026-12-09T07:00:00+09:00"
   },
   {
-   "title": "FRBの決定を前に米国債利回りが上昇。ユーロ圏債券利回り低下",
-   "link": "https://www.wsj.com/economy/central-banking/u-s-treasury-yields-little-changed-as-market-ponders-feds-rate-path-beyond-expected-hike-2eca4ee6?mod=rss_markets_main",
-   "summary": "投資家が広く予想されていた25ベーシスポイントの金利を超える連邦準備理事会の金融政策見通しを熟考する中、国債利回りは上昇に転じた。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T06:53:00+09:00",
-   "lang": "en",
-   "title_orig": "U.S. Treasury Yields Rise Ahead of Fed Decision; Eurozone Bond Yields Fall"
-  },
-  {
-   "title": "｢親の七光り｣｢コネにも限度がある｣との声まで⋯辻希美の娘･希空への過剰バッシングに見る｢2世代でたたかれる｣残酷さ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966999?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "映画で初主演という大役を任された希空さんへの批判がネット上で加熱し､母･辻希美さんの過去の\"ママだたき\"まで蒸し返されています。正当な疑問を超えた誹謗や､本人だけでなく家族にまで及ぶ執拗な非難。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T06:50:00+09:00"
-  },
-  {
-   "title": "FRBの決定を前に米国株は上昇",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-up-ahead-of-fed-decision-d6270cb5?mod=rss_markets_main",
-   "summary": "トレーダーらが中央銀行と人工知能の先駆けからのシグナルを待ったため、水曜日の連邦準備理事会の決定に先立って米国株は上昇した",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T06:46:00+09:00",
-   "lang": "en",
-   "title_orig": "U.S. Stocks Up Ahead of Fed Decision"
-  },
-  {
-   "title": "プロゴルファー諦め｢印鑑｣の家業を継いだ青年､遠回りの末に気づいた\"一生もの\"の価値―\"完全手彫り\"に高まるニーズ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966639?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "デジタル化や｢脱ハンコ｣の波が押し寄せた今も､印鑑は完全には姿を消していません。数を求める時代から､人生の節目や想いを託す｢一生もの｣としての価値へと変容する印鑑。その新たな存在意義に迫ります。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T06:45:00+09:00"
-  },
-  {
-   "title": "脱ハンコの時代に《1本数十万円》の法人印が選ばれるのはなぜ？ 希少素材や新技法に挑む職人が見つめる｢印鑑の未来｣ | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966623?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "｢脱ハンコ｣の時代にあえて手彫り印鑑を選ぶ人もいます。すべての工程を職人が手作業で仕上げる｢完全手彫り｣の魅力とは何か。わずか数センチの印面に込められた技と思い､そして経営者がそこに託す自身の信念と…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T06:45:00+09:00"
-  },
-  {
-   "title": "FRBの決定が迫る中、市場は揺れる",
-   "link": "https://www.wsj.com/finance/stocks/markets-waver-as-fed-decision-looms-c8ae5913?mod=rss_markets_main",
-   "summary": "さらに、SpaceX は回復し、AutoZone は速度の上昇に見舞われます",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T06:37:00+09:00",
-   "lang": "en",
-   "title_orig": "Markets Waver As Fed Decision Looms"
-  },
-  {
-   "title": "0.78秒に1個売れているファミマの｢ワンコイン海苔弁当｣…セブンとローソン｢のり弁｣食べ比べした35歳独身の\"正直な感想\" | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966572?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "物価高騰が続く中､ファミリーマートの｢ファミマ･ザ･海苔弁当｣がわずか9日で100万食突破という快挙を達成。コンビニ弁当の価格高騰が叫ばれる時代に､ワンコインで味も量も満足できる\"奇跡の海苔弁\"が支…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T06:30:00+09:00"
-  },
-  {
-   "title": "コメックスゴールドは0.34%高の3771.10ドルで決済",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-falls-as-investors-await-fed-policy-signals-9c6d9877?mod=rss_markets_main",
-   "summary": "金は5回連続の上昇で終了した。銀も上昇した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T06:24:00+09:00",
-   "lang": "en",
-   "title_orig": "Comex Gold Settles 0.34% Higher at $3771.10"
-  },
-  {
-   "title": "2026年｢映画興収ランキングTOP10｣ちいかわは何位？\"国宝\"級の特大ヒットが不在､苦戦の｢邦画実写｣で分かれた明暗 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966988?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "2026年の映画興収が出揃いました。昨年は｢鬼滅の刃｣｢国宝｣とスーパーヒットが出ましたが､今年はどうだったのでしょうか？",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T06:15:00+09:00"
-  },
-  {
-   "title": "シュワルツマンが英国国立劇場の記録となる5,000万ポンドを贈呈",
-   "link": "https://www.ft.com/content/131f55e9-352d-42d2-a053-9c91ad986dfe?syn-25a6b1a6=1",
-   "summary": "この寄付は、英国の舞台芸術団体への寄付として報告されたものの中で最大額の一つとなる",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-09T06:00:02+09:00",
-   "lang": "en",
-   "title_orig": "Schwarzman gives UK National Theatre record £50mn"
-  },
-  {
-   "title": "値上げ11回なのに店頭価格上がらぬ食用油　社長が語る消費者の変化",
-   "link": "https://www.asahi.com/articles/ASVD71GY1VD7ULFA01HM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-09T06:00:00+09:00"
-  },
-  {
-   "title": "値段高くてもオリーブ油が市場首位なぜ　日清オイリオ社長が語る理由",
-   "link": "https://www.asahi.com/articles/ASVD73TV1VD7ULFA008M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-09T06:00:00+09:00"
-  },
-  {
-   "title": "【証言】｢ADKは全部知っている｣関係者が語る循環取引の内幕､オルツ事件で見過ごされた大手広告代理店の関与 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966992?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "「ADKは全部知っている」。オルツ事件で循環取引に加わった会社の幹部は淡々と口にした。オルツによる循環取引を利用した不正会計事件では、同社の元社長ら4人が金融商品取引法違反（有価証券報告書の虚偽記載…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-09T06:00:00+09:00"
-  },
-  {
    "title": "半導体は15兆円、AI拠点も1000万キロワット追加へ　高市政権が示す「成長戦略」の勝ち筋",
    "link": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
    "summary": "政府は12月8日、日本成長戦略会議を開催し、高市早苗政権が掲げる「戦略17分野」に関する今後5年間の政策や投資事業計画を盛り込んだ「日本成長戦略実行計画」の原案を示した。",
    "source": "ITmedia ビジネス",
    "category": "経済専門メディア",
    "published": "2026-12-09T06:00:00+09:00"
-  },
-  {
-   "title": "破産した病院の買主が破産そのものに陥る",
-   "link": "https://www.wsj.com/pro/bankruptcy/buyer-of-bankrupt-hospitals-lands-in-bankruptcy-itself-7256e0a1?mod=rss_markets_main",
-   "summary": "アメリカン・ヘルスケア・システムズのオーナー兼最高経営責任者（CEO）マイケル・サリアン氏は、財務上の不正を主張する訴訟に直面している。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T05:58:00+09:00",
-   "lang": "en",
-   "title_orig": "Buyer of Bankrupt Hospitals Lands in Bankruptcy Itself"
-  },
-  {
-   "title": "原油、3日連続の下落を記録",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-falls-crude-market-likely-remains-vulnerable-eb8d10cc?mod=rss_markets_main",
-   "summary": "中東での攻撃の増加を受けて、原油先物は上昇して落ち着いた。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-09T05:53:00+09:00",
-   "lang": "en",
-   "title_orig": "Crude Oil Snaps 3-Day Losing Streak"
   },
   {
    "title": "きっかけは「問い合わせフォーム」　味の素×置き型社食スタートアップが、半年で事業化できたワケ",
@@ -499,36 +737,6 @@
    "published": "2026-12-09T05:00:00+09:00"
   },
   {
-   "title": "米規制当局、シティを同意命令下に維持、再建努力に打撃",
-   "link": "https://www.ft.com/content/1dd6e999-c515-4a8b-ba9e-88f9a15ce81f?syn-25a6b1a6=1",
-   "summary": "監視当局は同行に対し、懲罰的措置を解除するには十分な行動がなかったと主張した",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-09T04:25:06+09:00",
-   "lang": "en",
-   "title_orig": "US regulators keep Citi under consent orders in blow to turnaround effort"
-  },
-  {
-   "title": "米国の告発により、Megaspeed の Nvidia チップ密輸疑惑と Super Micro 幹部の関係が明らかに",
-   "link": "https://www.ft.com/content/e0ff2f9f-2977-4d36-90fd-362a5db70122?syn-25a6b1a6=1",
-   "summary": "司法省、米国の輸出規則に違反して先進AIチップの出荷を共謀したとして中国人実業家を告発",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-09T03:42:58+09:00",
-   "lang": "en",
-   "title_orig": "US charges link Megaspeed’s alleged Nvidia chip smuggling to Super Micro executive"
-  },
-  {
-   "title": "NSA、外国勢力が米国の大手AI企業を「積極的に標的にしている」と発表",
-   "link": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
-   "summary": "この声明は、サイバーセキュリティを支えるテクノロジーの堅牢性に対する懸念が高まる中で発表された。",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-09T03:34:51+09:00",
-   "lang": "en",
-   "title_orig": "NSA says foreign actors are ‘actively targeting’ leading US AI companies"
-  },
-  {
    "title": "カルシ氏、最高裁判所がスポーツ予測市場訴訟をパントすることを望んでいる",
    "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
    "summary": "イベント契約プラットフォームは月曜日の準備書面で、下級裁判所は規制当局の新たな規則に基づいて過去の判決を再検討する必要があると述べた。",
@@ -537,16 +745,6 @@
    "published": "2026-12-09T02:01:51+09:00",
    "lang": "en",
    "title_orig": "Kalshi wants the Supreme Court to punt on sports prediction markets case"
-  },
-  {
-   "title": "ドイツ、第二次世界大戦後初の極右州首相を選出",
-   "link": "https://www.ft.com/content/7a571789-7101-40f5-a5d0-06ca76b1e29f?syn-25a6b1a6=1",
-   "summary": "ドイツ東部ザクセン・アンハルト州の政権運営にドイツ指導者ウルリッヒ・ジークムント氏の代替候補が投票",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-09T02:00:11+09:00",
-   "lang": "en",
-   "title_orig": "Germany elects first far-right state premier since second world war"
   },
   {
    "title": "カルシとウォール街はスポーツ指数を構築しており、ヘッジがリスク管理に役立つと主張している",
@@ -559,16 +757,6 @@
    "title_orig": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk"
   },
   {
-   "title": "億万長者にとってセカンドハウスが再び素晴らしいものになる",
-   "link": "https://www.ft.com/content/3934371e-5af1-456f-9e84-25d351251ac6?syn-25a6b1a6=1",
-   "summary": "ニューヨーク州ピエ・タ・テール税に対する司法省の攻撃は数百万の一般住宅所有者にリスクをもたらす",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-08T23:21:37+09:00",
-   "lang": "en",
-   "title_orig": "Making second homes great again for billionaires"
-  },
-  {
    "title": "しゃぶ葉 カニ食べ放題を巡り謝罪",
    "link": "https://news.yahoo.co.jp/pickup/6605524?source=rss",
    "summary": "",
@@ -577,142 +765,12 @@
    "published": "2026-12-08T23:03:21+09:00"
   },
   {
-   "title": "トランプ大統領の後継者を巡るルビオ氏とバンス氏の不毛な争い",
-   "link": "https://www.ft.com/content/6b35d157-2a75-4bb1-86e8-e770089f04b0?syn-25a6b1a6=1",
-   "summary": "米国大統領の支持は死のキスであり、どちらもそれなしでは生きていけない",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-08T21:42:10+09:00",
-   "lang": "en",
-   "title_orig": "Rubio and Vance’s futile battle to succeed Trump"
-  },
-  {
-   "title": "東京都の税収、5千億円程度を地方に配分案　政府・与党が検討",
-   "link": "https://www.asahi.com/articles/ASVD83QJXVD8ULFA02DM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T21:28:53+09:00"
-  },
-  {
-   "title": "共同通信記者が記事盗用やねつ造",
-   "link": "https://news.yahoo.co.jp/pickup/6605511?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-08T21:16:34+09:00"
-  },
-  {
-   "title": "バブル期の借り手守った「5年・125%」ルール　大手行廃止余波は",
-   "link": "https://www.asahi.com/articles/ASVD83T73VD8ULFA00ZM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T21:12:13+09:00"
-  },
-  {
-   "title": "北海道銀と北洋銀、20信金が連携　GX・AI支援の金融拠点目指す",
-   "link": "https://www.asahi.com/articles/ASVD83PPMVD8IIPE01BM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T20:20:53+09:00"
-  },
-  {
-   "title": "三井住友信託銀、住宅ローン「5年ルール」「125%ルール」廃止へ",
-   "link": "https://www.asahi.com/articles/ASVD83K69VD8ULFA00XM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T20:14:05+09:00"
-  },
-  {
-   "title": "防衛費８６兆円を要求　自民有志、増税「避けず」",
-   "link": "https://www.jiji.com/jc/article?k=2026120801915&g=pol&m=rss",
-   "summary": "",
-   "source": "時事通信",
-   "category": "報道機関",
-   "published": "2026-12-08T19:41:00+09:00"
-  },
-  {
-   "title": "メタ、豪州で153万アカウント削除　16歳未満禁止の法施行1年",
-   "link": "https://www.asahi.com/articles/ASVD833LZVD8SFVU2JWM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T19:22:27+09:00"
-  },
-  {
-   "title": "労務管理サイトで他社乗り換え妨害、公取委命令は「適法」　東京地裁",
-   "link": "https://www.asahi.com/articles/ASVD82VPRVD8UTIL007M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T18:52:36+09:00"
-  },
-  {
-   "title": "はなまるうどん関東1号店 閉店へ",
-   "link": "https://news.yahoo.co.jp/pickup/6605500?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-08T18:51:17+09:00"
-  },
-  {
-   "title": "万博EVバスのEVMJ、破産へ　全国に330台納入、広がる動揺",
-   "link": "https://www.asahi.com/articles/ASVD80R75VD8PLFA001M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T18:34:42+09:00"
-  },
-  {
-   "title": "車の銘板から木製御朱印帳へ　印刷加工会社がBtoCに挑む狙いとは",
-   "link": "https://www.asahi.com/articles/ASVD80J5TVD8OIPE00VM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T18:30:00+09:00"
-  },
-  {
    "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))",
    "link": "https://www.mof.go.jp/public_relations/conference/my20261208.html",
    "summary": "",
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-08T18:15:00+09:00"
-  },
-  {
-   "title": "馬喰町駅ドア設置「前倒し」JR東",
-   "link": "https://news.yahoo.co.jp/pickup/6605496?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-08T17:59:33+09:00"
-  },
-  {
-   "title": "11月の街角景気「持ち直しの動き緩やかに」　見方を引き下げ",
-   "link": "https://www.asahi.com/articles/ASVD82HW3VD8ULFA01SM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T17:59:22+09:00"
-  },
-  {
-   "title": "今後5年の政府支出規模を明示へ　「日本成長戦略」の重点項目",
-   "link": "https://www.asahi.com/articles/ASVD82JZWVD8ULFA01WM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T17:55:50+09:00"
-  },
-  {
-   "title": "京都市営バス「二重価格」決定　オーバーツーリズム対策、市議会可決",
-   "link": "https://www.asahi.com/articles/ASVD82QR5VD8PLZB005M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-08T17:39:02+09:00"
   },
   {
    "title": "財政投融資分科会（令和8年12月8日開催）資料一覧",
@@ -745,14 +803,6 @@
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-08T15:15:00+09:00"
-  },
-  {
-   "title": "パルクローゼット 約960万件流出",
-   "link": "https://news.yahoo.co.jp/pickup/6605476?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-08T14:14:38+09:00"
   },
   {
    "title": "30年利付国債（第92回）の入札結果（令和8年12月8日入札）",
@@ -819,30 +869,6 @@
    "published": "2026-12-08T08:50:00+09:00"
   },
   {
-   "title": "貿易統計(令和8年11月上中旬分速報)【税関ホームページ】",
-   "link": "https://www.mof.go.jp/outside_link/20261207133814.html",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-08T08:50:00+09:00"
-  },
-  {
-   "title": "対外及び対内証券売買契約等の状況(月次・指定報告機関ベース)",
-   "link": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-08T08:50:00+09:00"
-  },
-  {
-   "title": "令和8年10月中 国際収支状況（速報）の概要",
-   "link": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-08T08:50:00+09:00"
-  },
-  {
    "title": "「KPIは睡眠時間」──オードリー・タンに聞く、日本企業の生産性が上がらない根本原因",
    "link": "https://www.itmedia.co.jp/business/articles/2612/08/news039.html",
    "summary": "生産性の低さが指摘されている日本。人口減少が追い打ちをかける中で、現状を打開するためには、どうしたらいいのか。企業はAIをどのように使いこなしていくべきなのか。オードリー・タンさんに聞いた。",
@@ -883,22 +909,6 @@
    "published": "2026-12-08T05:42:19+09:00",
    "lang": "en",
    "title_orig": "The Fed's looming interest rate increase is the easy part. What comes next will be harder"
-  },
-  {
-   "title": "宝HDは「ビール事業の失敗」から何を学んだのか　「積小為大」で新規事業を育て、売上高2000億円を目指す",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/08/news017.html",
-   "summary": "「既存事業以外はノイズ」――老舗企業が新規事業に挑む難しさをこう語る宝HD。ビール撤退の教訓から学んだ「自社の勝ち方」と、年商20万円から始まったバイオ事業にみる「積小為大」の戦略とは。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-08T05:30:00+09:00"
-  },
-  {
-   "title": "なぜ先駆者「ヤフオク」は、14年遅れで参入した「メルカリ」に負けたのか",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/08/news012.html",
-   "summary": "国内の個人間取引市場を開拓した「ヤフオク」に対し、14年遅れで参入した「メルカリ」が2024年に流通総額で逆転した。リユース市場が拡大する中、なぜ先駆者であるLINEヤフーは成長が鈍化し、後発のメルカリが覇権を握れたのか。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-08T05:30:00+09:00"
   },
   {
    "title": "国際関係,バーゼル銀行監督委員会による市中協議文書「技術的改訂―各種の技術的改訂」について公表しました。",
@@ -947,14 +957,6 @@
    "source": "日本銀行",
    "category": "公的機関",
    "published": "2026-12-07T14:00:00+09:00"
-  },
-  {
-   "title": "障害のある方を対象とした募集について",
-   "link": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-07T10:30:00+09:00"
   },
   {
    "title": "中国政府の「共同繁栄」に向けた3兆ドル規模の後継者計画の試練",
