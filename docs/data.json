@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T11:19:25.098585+09:00",
+ "generated_at": "2026-12-17T17:39:03.889428+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -58,10 +58,7 @@
    "category": "海外金融"
   }
  ],
- "errors": [
-  "NHK 経済: HTTP Error 403: Forbidden",
-  "朝日新聞 経済: HTTP Error 403: Forbidden"
- ],
+ "errors": [],
  "items": [
   {
    "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
@@ -80,12 +77,370 @@
    "published": "2026-12-17T19:00:00+09:00"
   },
   {
+   "title": "ドイツ取引所のクリアストリーム、イラン資産19億8000万ドルの引き渡し命令",
+   "link": "https://www.wsj.com/finance/deutsche-boerses-clearstream-ordered-to-surrender-1-98-billion-in-iranian-assets-bf515406?mod=rss_markets_main",
+   "summary": "ニューヨークの連邦地方裁判所は、判決債権者に支払うため、未払い利息とともにこの金を米国の和解基金に移さなければならないとの判決を下した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T17:35:00+09:00",
+   "lang": "en",
+   "title_orig": "Deutsche Boerse’s Clearstream Ordered to Surrender $1.98 Billion in Iranian Assets"
+  },
+  {
+   "title": "新型パジェロ発売 7000台超を受注",
+   "link": "https://news.yahoo.co.jp/pickup/6606588?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-17T17:29:04+09:00"
+  },
+  {
+   "title": "インペリアル・ブランド、アルトリア・コンソーシアムからの最新の360億ドルの買収アプローチを拒否",
+   "link": "https://www.wsj.com/finance/investing/imperial-brands-rejects-latest-36-billion-takeover-approach-from-altria-consortium-bbfa18e7?mod=rss_markets_main",
+   "summary": "ロンドンに上場している同社は、アルトリア・グループと日本たばこ産業からの最新の買収アプローチにより同社の価値が大幅に過小評価されたと述べた。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T17:16:00+09:00",
+   "lang": "en",
+   "title_orig": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium"
+  },
+  {
+   "title": "インペリアル・ブランズ、ライバルからの288億ポンドの入札を拒否",
+   "link": "https://www.ft.com/content/37b6cf99-d475-418b-acdf-57400f3a30b0?syn-25a6b1a6=1",
+   "summary": "ロンドン上場タバコメーカー、アルトリアと日本たばこ産業からのアプローチは同社を「著しく過小評価している」と発言",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T17:09:28+09:00",
+   "lang": "en",
+   "title_orig": "Imperial Brands rejects £28.8bn bid from rivals"
+  },
+  {
+   "title": "首都圏新築マンション増える在庫、5年半ぶりの水準　金利上昇が影響",
+   "link": "https://www.asahi.com/articles/ASVDK2JXQVDKULFA01RM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T17:09:16+09:00"
+  },
+  {
+   "title": "メガバンクが中小企業に攻勢　最後発の三菱UFJ、来年に新サービス",
+   "link": "https://www.asahi.com/articles/ASVDK2DDYVDKULFA00VM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T17:07:28+09:00"
+  },
+  {
+   "title": "三菱自、パジェロでアフリカレース参加へ　ダカール・ラリー復帰も？",
+   "link": "https://www.asahi.com/articles/ASVDK2D6NVDKULFA00SM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T17:06:05+09:00"
+  },
+  {
+   "title": "消費税減税「効果なし」５４％　過半数が文科相辞任要求―内閣支持横ばい・時事世論調査",
+   "link": "https://www.jiji.com/jc/article?k=2026121700769&g=pol&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-17T17:02:00+09:00"
+  },
+  {
+   "title": "自衛官｢拷問訓練｣で高市政権\"最大の危機\"のはずが… 動きたくても動けない野党｢小沢新党ショック｣の深刻すぎる波紋 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967899?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "自衛官死亡事件は高市政権にとって政権を揺るがす大ピンチ。しかし､それを追及する立場の野党の動きが冴えません。その背後には｢政界の壊し屋｣の影が見え隠れします。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-17T17:00:00+09:00"
+  },
+  {
+   "title": "2日間の日銀会合が始まり円相場は堅調",
+   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
+   "summary": "２日間にわたる日銀会合が始まると、円は取引序盤で他の通貨に対して値固めとなった。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T16:58:00+09:00",
+   "lang": "en",
+   "title_orig": "Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off"
+  },
+  {
+   "title": "サントスと合弁パートナーが138億5,000万ドルのパプアLNGプロジェクトへの最終投資決定を下す",
+   "link": "https://www.wsj.com/business/energy-oil/santos-jv-partners-take-final-investment-decision-on-13-85-billion-papua-lng-project-74a9eedb?mod=rss_markets_main",
+   "summary": "サントスとエクソンモービルやトータルエナジーを含むパートナーは、パプアニューギニアの液化天然ガスプロジェクトへの最終投資決定を承認した",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T16:45:00+09:00",
+   "lang": "en",
+   "title_orig": "Santos, JV Partners Take Final Investment Decision on $13.85 Billion Papua LNG Project"
+  },
+  {
+   "title": "都の税収、４８００億円を再配分　偏在是正、高市首相・小池知事が合意―与党税制大綱、１８日決定",
+   "link": "https://www.jiji.com/jc/article?k=2026121700605&g=pol&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-17T16:29:00+09:00"
+  },
+  {
+   "title": "ドコモ、11月に相次いだ通信障害　ソフトの不具合と判断ミス重なる",
+   "link": "https://www.asahi.com/articles/ASVDK2D1GVDKULFA012M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T16:22:57+09:00"
+  },
+  {
+   "title": "米国財務省利回りが上昇。欧州はドイツの資金計画、BOE、ECB理事会に焦点を当てる",
+   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-europe-focuses-on-german-funding-plans-boe-and-ecb-meetings-67c21b49?mod=rss_markets_main",
+   "summary": "株式市場のセンチメントが改善するにつれて国債利回りが上昇する一方、欧州では投資家がドイツの2027年の借入計画と中央銀行に注目した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T16:10:00+09:00",
+   "lang": "en",
+   "title_orig": "U.S. Treasury Yields Rise; Europe Focuses on German Funding Plans, BOE and ECB Meetings"
+  },
+  {
+   "title": "実質輸出入の動向",
+   "link": "http://www.boj.or.jp/research/research_data/reri/index.htm",
+   "summary": "",
+   "source": "日本銀行",
+   "category": "公的機関",
+   "published": "2026-12-17T16:00:00+09:00"
+  },
+  {
+   "title": "個人金融資産 2522兆円で過去最高",
+   "link": "https://news.yahoo.co.jp/pickup/6606572?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-17T15:54:57+09:00"
+  },
+  {
+   "title": "ドナルド・トランプ氏、エプスタインファイルをさらに公開する法案に拒否権を発動",
+   "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
+   "summary": "米国大統領、法案は「さらなる国民の透明性をもたらさない」と発言",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T15:41:55+09:00",
+   "lang": "en",
+   "title_orig": "Donald Trump vetoes bill to release more Epstein files"
+  },
+  {
+   "title": "公取委、4478社に注意喚起　値上げ要請できない企業も",
+   "link": "https://www.asahi.com/articles/ASVDK1TFCVDKULFA025M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T15:40:00+09:00"
+  },
+  {
+   "title": "イオンPB、年末年始に5～31%値下げ　ナゲットや餅など34品",
+   "link": "https://www.asahi.com/articles/ASVDK223VVDKULFA00GM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T15:25:03+09:00"
+  },
+  {
+   "title": "明治 来年2月から100品値上げへ",
+   "link": "https://news.yahoo.co.jp/pickup/6606566?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-17T15:23:07+09:00"
+  },
+  {
+   "title": "トヨタ、箱根駅伝の選手伴走車をEVに　前回大会よりCO2を半減",
+   "link": "https://www.asahi.com/articles/ASVDK1V11VDKULFA010M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T15:15:41+09:00"
+  },
+  {
+   "title": "20年利付国債（第198回）の第II非価格競争入札結果（令和8年12月17日入札）",
+   "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217a.htm",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-17T15:15:00+09:00"
+  },
+  {
+   "title": "投資家がハイテク取引とFRBの見通しを検討し、アジア株はまちまち",
+   "link": "https://www.wsj.com/finance/stocks/asian-stocks-mostly-higher-as-investors-weigh-tech-deals-fed-outlook-c898f50c?mod=rss_markets_main",
+   "summary": "投資家はハイテクセクターの動向と連邦準備理事会によるさらなる利上げの見通しを比較検討した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T14:42:00+09:00",
+   "lang": "en",
+   "title_orig": "Asian Stocks Mixed as Investors Weigh Tech Deals, Fed Outlook"
+  },
+  {
+   "title": "自衛官ら5人逮捕でも収束しない…隊員の｢私的訓練での死亡事件｣が､文民統制まで揺るがす《国家の重大事》であるワケ | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967878?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "陸上自衛隊員の｢私的訓練｣での死亡事件が､自衛隊や政府全体の管理･監督体制､文民統制のあり方にまで波紋を広げています。不信や説明責任のジレンマが深まる中､組織は信頼を取り戻せるのでしょうか。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-17T14:35:00+09:00"
+  },
+  {
+   "title": "日経平均株価は1.3%上昇、ウォール街の利益に追随",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
+   "summary": "日経平均株価は1.3%上昇して58777.65となり、一晩のウォール街の上昇を追随した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-17T14:13:00+09:00",
+   "lang": "en",
+   "title_orig": "Nikkei Rises 1.3%, Tracking Wall Street Gains"
+  },
+  {
+   "title": "中小企業は自らの損失に賭けています。それがどのように報われるかは次のとおりです",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "summary": "中小企業は営業リスクをヘッジするために予測市場を利用することが増えていますが、流動性が低く、スプレッドが広く、ベーシスリスクが高いため、株価上昇率が制限される可能性があります。",
+   "source": "CNBC",
+   "category": "海外金融",
+   "published": "2026-12-17T14:07:40+09:00",
+   "lang": "en",
+   "title_orig": "Small businesses are betting against their own losses. Here’s how it could pay off"
+  },
+  {
+   "title": "考えられないことを考えてAIを国有化する",
+   "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
+   "summary": "市場原理では財務的、倫理的、実存的リスクを解決できない",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T14:00:17+09:00",
+   "lang": "en",
+   "title_orig": "Think the unthinkable and nationalise AI"
+  },
+  {
+   "title": "湾岸諸国はイランの照準から独自の道を模索",
+   "link": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
+   "summary": "この地域の米国の同盟国は、米国によるいかなる行動も自国の領土への攻撃につながる可能性があると懸念している",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T14:00:17+09:00",
+   "lang": "en",
+   "title_orig": "Gulf states seek their own paths out of Iran crosshairs"
+  },
+  {
+   "title": "過去の修正の亡霊",
+   "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+   "summary": "株価がさらに悪化すれば、FRBは私たちを救うことができないだろう",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T14:00:16+09:00",
+   "lang": "en",
+   "title_orig": "The ghosts of corrections past"
+  },
+  {
+   "title": "米国と英国の銀行が資本規制の骨抜きで2兆2000億ドルの恩恵を受ける",
+   "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+   "summary": "ドナルド・トランプ政権下での規制緩和推進は、金融危機改革に反対する長年のロビー活動を経て",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T14:00:16+09:00",
+   "lang": "en",
+   "title_orig": "US and UK banks enjoy $2.2tn boost from watered-down capital rules"
+  },
+  {
+   "title": "サーゲイ・ブリンによるGoogleのリメイク",
+   "link": "https://www.ft.com/content/7ec715e0-e1f3-42d4-89d1-d5ee9f63baa0?syn-25a6b1a6=1",
+   "summary": "共同創設者のこの巨大テクノロジー企業の AI 戦略における重要人物としての登場は、知識の追求から商業への移行を示している",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-17T14:00:09+09:00",
+   "lang": "en",
+   "title_orig": "Sergey Brin’s remaking of Google"
+  },
+  {
+   "title": "都の税収4800億円を地方に配分　偏在是正で政府・与党最終調整",
+   "link": "https://www.asahi.com/articles/ASVDK15V5VDKULFA011M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T13:02:35+09:00"
+  },
+  {
+   "title": "食料品の消費減税 飲食店に影響は",
+   "link": "https://news.yahoo.co.jp/pickup/6606551?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-17T12:45:17+09:00"
+  },
+  {
+   "title": "20年利付国債（第198回）の入札結果（令和8年12月17日入札）",
+   "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-17T12:35:00+09:00"
+  },
+  {
+   "title": "三井不動産が「おせっかいな大家」を自認するワケ　植田俊社長が語ったこと",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/17/news041.html",
+   "summary": "三井不動産が“脱・不動産デベロッパー”の道を歩んでる。目指す姿について、同社の植田俊社長は「おせっかいな大家」と表現する。直近では半導体産業にも参入した。同社はどこに向かおうとしているのか。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-17T12:30:00+09:00"
+  },
+  {
+   "title": "国庫短期証券（第1427回）の入札結果",
+   "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-17T12:30:00+09:00"
+  },
+  {
+   "title": "小池都知事が「偏在是正」受け入れ　高市首相の説明に「一定評価」",
+   "link": "https://www.asahi.com/articles/ASVDH4S0SVDHOXIE04DM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T12:21:21+09:00"
+  },
+  {
+   "title": "せいろの下の鍋も活用！ ｢蒸しパンとポトフ風スープ｣が一度に作れる､おもてなしにも便利な二段調理 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966852?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "鍋とせいろを重ねて活用する\"二段調理\"で､手軽に2品同時調理が叶います。レモン香る蒸しパンとスペアリブのスープの作り方をご紹介します。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-17T12:00:00+09:00"
+  },
+  {
+   "title": "日立企業CM なじみの歌声消える",
+   "link": "https://news.yahoo.co.jp/pickup/6606543?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-17T11:56:24+09:00"
+  },
+  {
+   "title": "隣国にできた「シン・大韓航空」　強敵にJALやANAはどう対応？",
+   "link": "https://www.asahi.com/articles/ASVDJ42L2VDJULFA008M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T11:30:00+09:00"
+  },
+  {
    "title": "羽田事故 一部乗客に指示伝わらず",
    "link": "https://news.yahoo.co.jp/pickup/6606533?source=rss",
    "summary": "",
    "source": "Yahoo!経済トピックス",
    "category": "編集部厳選",
    "published": "2026-12-17T11:11:41+09:00"
+  },
+  {
+   "title": "「この木なんの木♪」歌声も木も消える　日立CM、半世紀超の転機",
+   "link": "https://www.asahi.com/articles/ASVDJ0DLVVDJULFA01LM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T11:00:00+09:00"
   },
   {
    "title": "台湾ヤクザと中国､生成AIが結託した｢選挙介入｣の衝撃…巧妙化しつつも詰めが甘いデジタル工作に日本も無関係でない | 政治・経済・投資 | 東洋経済オンライン",
@@ -148,14 +503,12 @@
    "title_orig": "Gold Rises in Likely Technical Rebound"
   },
   {
-   "title": "原油上昇。最近の販売は行き過ぎと思われる",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-recent-selling-appears-overdone-1f125846?mod=rss_markets_main",
-   "summary": "アジア貿易で得られた石油。 ＡＮＺによると、最近の売りが行き過ぎであるというテクニカルな兆候を受けて、買い手が原油市場に戻ってきている可能性が高いという。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T10:21:00+09:00",
-   "lang": "en",
-   "title_orig": "Oil Rises; Recent Selling Appears Overdone"
+   "title": "JT、米たばこ大手と英インペリアル買収検討 　5.9兆円規模か",
+   "link": "https://www.asahi.com/articles/ASVDK0BM4VDKULFA024M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T10:20:00+09:00"
   },
   {
    "title": "国庫短期証券（第1427回）の入札発行",
@@ -218,26 +571,6 @@
    "published": "2026-12-17T10:00:00+09:00"
   },
   {
-   "title": "2日間の日銀会合が始まり円相場は堅調",
-   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-as-bojs-two-day-meeting-kicks-off-0a945f6c?mod=rss_markets_main",
-   "summary": "２日間にわたる日銀会合が始まると、円は取引序盤で他の通貨に対して値固めとなった。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T09:48:00+09:00",
-   "lang": "en",
-   "title_orig": "Yen Consolidates as BOJ’s Two-Day Meeting Kicks Off"
-  },
-  {
-   "title": "エンジニアリングネイチャーチャイナスタイル",
-   "link": "https://www.ft.com/content/28ebc3ff-3ac8-452a-9825-90651757c501?syn-25a6b1a6=1",
-   "summary": "研究者たちは、数十年にわたって数十億本の木を植えるという北京のプロジェクトの隠れたコストを発見している",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T09:30:06+09:00",
-   "lang": "en",
-   "title_orig": "Engineering nature China-style"
-  },
-  {
    "title": "｢大酒飲み｣の遺体を解剖すると何が見えるのか…法医学者が明かすアルコールの\"本当の恐ろしさ\" | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/967618?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "summary": "年末年始は飲酒の機会が増える一方で､お酒の過剰摂取がもたらす本当の危険をご存知でしょうか。肝臓や脳など､法医学者が解剖で見た\"体の変化\"と突然死のリスク。",
@@ -252,34 +585,6 @@
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-17T09:30:00+09:00"
-  },
-  {
-   "title": "日経平均株価は1.3%上昇、ウォール街の利益に追随",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-1-3-tracking-wall-street-gains-859fdd92?mod=rss_markets_main",
-   "summary": "日経平均株価は1.3%上昇して58777.65となり、一晩のウォール街の上昇を追随した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T09:19:00+09:00",
-   "lang": "en",
-   "title_orig": "Nikkei Rises 1.3%, Tracking Wall Street Gains"
-  },
-  {
-   "title": "Anthropic データセンターパートナー、50 億ドルの債権売却で高額な借入コストを支払う",
-   "link": "https://www.ft.com/content/6fbf3c08-04f2-4a45-9553-7e4ffdb92c02?syn-25a6b1a6=1",
-   "summary": "AI ラボは、10.25% のクーポンが付いた TeraWulf の債券の存続期間にわたる追加支払いを通じて、より高い金利コストをカバーします",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T09:14:01+09:00",
-   "lang": "en",
-   "title_orig": "Anthropic data centre partner pays steep borrowing cost on $5bn debt sale"
-  },
-  {
-   "title": "新免税制度 買い物控える訪日客",
-   "link": "https://news.yahoo.co.jp/pickup/6606522?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-17T09:13:11+09:00"
   },
   {
    "title": "｢若手や子どもはデジタルに詳しい｣は危険な思い込み　年齢や学歴ではわからない｢本当の実力｣を見抜く\"4つの問い\" | ライフ | 東洋経済オンライン",
@@ -358,14 +663,12 @@
    "published": "2026-12-17T08:15:00+09:00"
   },
   {
-   "title": "意見 |プーチン大統領の資産を手に入れる時が来た",
-   "link": "https://www.wsj.com/opinion/russian-assets-europe-vladimir-putin-g-20-f835fb54?mod=rss_markets_main",
-   "summary": "トランプ当局者がマール・ア・ラーゴでラブロフ氏と大騒ぎするのは、不快な光景だった。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T08:10:00+09:00",
-   "lang": "en",
-   "title_orig": "Opinion | Time to Grab Putin’s Assets"
+   "title": "大韓航空とアシアナ航空が合併　1社集約で「世界トップ10」めざす",
+   "link": "https://www.asahi.com/articles/ASVDJ51VSVDJUHBI018M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-17T08:00:00+09:00"
   },
   {
    "title": "え､それやりすぎでは？ 初デートで腕を組み､手をつなぎ…40代女性が見せた大胆行動　婚活中のスキンシップが難しいワケ | ライフ | 東洋経済オンライン",
@@ -374,16 +677,6 @@
    "source": "東洋経済オンライン",
    "category": "経済専門メディア",
    "published": "2026-12-17T08:00:00+09:00"
-  },
-  {
-   "title": "トランプ政権、JPモルガンなど大手銀行への銀行廃止調査の終了を示唆",
-   "link": "https://www.wsj.com/finance/regulation/trump-officials-signal-end-to-debanking-probes-into-jpmorgan-other-big-banks-9412f52d?mod=rss_markets_main",
-   "summary": "米国検事のジャニーン・ピロ氏は新しい報告書の中で、銀行が政治的または宗教的な理由で顧客を遮断したとされる事例について詳しく述べている。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T07:49:00+09:00",
-   "lang": "en",
-   "title_orig": "Trump Officials Signal End to Debanking Probes Into JPMorgan, Other Big Banks"
   },
   {
    "title": "AIへの懸念が経済的に現実になると、セールスフォースの株価がライバルに後れを取る可能性があるとアナリストが警告",
@@ -424,50 +717,12 @@
    "title_orig": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry"
   },
   {
-   "title": "意見 |予測市場を巡る法廷闘争",
-   "link": "https://www.wsj.com/opinion/states-sue-cftc-gambling-prediction-markets-28bef9da?mod=rss_markets_main",
-   "summary": "各州は、CFTC規則が連邦主義に違反していると強く主張している。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T07:42:00+09:00",
-   "lang": "en",
-   "title_orig": "Opinion | The Legal Fight Over Prediction Markets"
-  },
-  {
    "title": "まだ間に合う！最終回刑事ドラマ『ボーダーズ』『ダウト』の見どころ､浅見光彦が\"集結\"も⋯『相棒』亀山は本当に卒業か | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/967711?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "summary": "今クールの刑事ドラマは注目作が目白押し。『ボーダーズ 警視庁特殊事件対策班』や『ダウト―15年目の復讐―』､そして人気長寿シリーズ『相棒 season25』など､見どころや\"ツッコミ\"どころ満載で視…",
    "source": "東洋経済オンライン",
    "category": "経済専門メディア",
    "published": "2026-12-17T07:30:00+09:00"
-  },
-  {
-   "title": "Google、子供向けAIを巡る和解金10億ドルの計上に合意",
-   "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=rss_markets_main",
-   "summary": "さらに、マーク・ウォルターは犯罪詐欺捜査と日本の高齢化技術への賭けを解決するために交渉中だ。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-17T07:28:00+09:00",
-   "lang": "en",
-   "title_orig": "Google Agrees to Record $1 Billion Settlement Over AI for Kids"
-  },
-  {
-   "title": "国連安全保障理事会、次期事務総長の人選をめぐり行き詰まった",
-   "link": "https://www.ft.com/content/4a46e451-5f82-49b5-827e-83351083409d?syn-25a6b1a6=1",
-   "summary": "アントニオ・グテーレス氏の後継者を巡り意見が分かれる中、暫定指導者選出の準備に世界機関が慌てる",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T07:27:17+09:00",
-   "lang": "en",
-   "title_orig": "UN Security Council deadlocked over choice of next secretary-general"
-  },
-  {
-   "title": "｢舐めすぎちゃうか｣｢芸人さんに対して｣丸山隆平の\"K批判\"が物議→番組を観ればわかる\"ただの悪口\"とは言えない背景 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967740?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "SUPER EIGHTの丸山隆平さんが､後輩アイドルのバラエティ番組での振る舞いに苦言を呈し､議論を呼んでいます。変化し続けるテレビ界で､先輩として伝えたかった思いとは何なのでしょうか。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-17T07:15:00+09:00"
   },
   {
    "title": "チャールズ・シュワブの thinkorswim 取引プラットフォームが停止中",
@@ -480,19 +735,19 @@
    "title_orig": "Charles Schwab's thinkorswim trading platform experiencing outage"
   },
   {
-   "title": "今や蜜芋ブームの主役なのに｢べちゃべちゃしてダメ｣と酷評の過去…干し芋で常識を変えた革命児《べにはるか》の軌跡 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967431?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "蜜芋ブームが日本のサツマイモ事情を一変させた今､ホクホク系としっとり系が魅力を競い合っています。干し芋人気の立役者｢べにはるか｣の開発秘話や､市場に新風を吹き込む新品種｢ゆめほくと｣とは？",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
+   "title": "「政府の借金に限界と代償」　英経済学者が語るトラスショックの教訓",
+   "link": "https://www.asahi.com/articles/ASVDG56T8VDGUHBI023M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
    "published": "2026-12-17T07:00:00+09:00"
   },
   {
-   "title": "昔はゴボウ並みに細かった…冬こそ食べたい《サツマイモ》､誕生までの確率10万分の1の熾烈な\"新品種オーディション\" | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967426?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "寒さとともに甘さが恋しくなるサツマイモ。昨今の\"蜜芋ブーム\"の立役者｢べにはるか｣は､保存食からスイーツへとサツマイモの価値を押し上げ､不動の人気を獲得しました。しかし､その誕生には驚くほどの努力と…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
+   "title": "「だけじゃない。テイジン」企業コピー　社長が反対押し切りやめた訳",
+   "link": "https://www.asahi.com/articles/ASVDF3WDLVDFPLFA005M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
    "published": "2026-12-17T07:00:00+09:00"
   },
   {
@@ -518,16 +773,6 @@
    "source": "ITmedia ビジネス",
    "category": "経済専門メディア",
    "published": "2026-12-17T07:00:00+09:00"
-  },
-  {
-   "title": "アルゼンチン、ミレイ氏の後押しで2027年の予備選挙を中止",
-   "link": "https://www.ft.com/content/e8ebf4a9-e296-4b8d-a351-bdad5a1823ec?syn-25a6b1a6=1",
-   "summary": "自由市場の指導者が10月の大統領投票を前に市場の混乱を避けようとして議会がコンテストを一時停止",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T06:55:51+09:00",
-   "lang": "en",
-   "title_orig": "Argentina cancels 2027 primary elections in boost to Milei"
   },
   {
    "title": "マイクロンの収益報告は大幅な成長を示すと予想されているが、ウォール街は不安を抱えている",
@@ -560,16 +805,6 @@
    "title_orig": "Top Fed official warns of threat to financial stability from AI boom"
   },
   {
-   "title": "詐欺師容疑者が米国とイランの交渉に自ら介入",
-   "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
-   "summary": "信用を失ったFBI情報提供者ガウラフ・スリバスタヴァは、米国財務省との関係者を利用して、自らをワシントンとテヘランの間のパイプ役であると見せかけた",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T05:30:09+09:00",
-   "lang": "en",
-   "title_orig": "Alleged conman inserted himself into US-Iran talks"
-  },
-  {
    "title": "セガやカルビー、自治体も参入する「ロブロックス」　いったい何が魅力的なのか？【幹部が語る】",
    "link": "https://www.itmedia.co.jp/business/articles/2612/17/news013.html",
    "summary": "小中学生を中心に1日平均1億3800万人が遊ぶ「Roblox」。近年はセガや講談社、バンダイナムコなど日本企業の参入も相次ぎ、日本国内のユーザー数も急成長している。なぜ今、日本企業がRobloxに注目するのか。日本統括責任者のアリ・ステイマン氏に聞いた。",
@@ -584,26 +819,6 @@
    "source": "ITmedia ビジネス",
    "category": "経済専門メディア",
    "published": "2026-12-17T05:30:00+09:00"
-  },
-  {
-   "title": "中国の研究者が OpenAI の新しいモデルを使用して暗号化の亀裂を発見",
-   "link": "https://www.ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23?syn-25a6b1a6=1",
-   "summary": "科学者は、現代のデジタルシステムを支える楕円曲線暗号を攻撃する理論的な方法を見つけるためにAIを使用したと述べています",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T05:25:34+09:00",
-   "lang": "en",
-   "title_orig": "Chinese researcher uses OpenAI’s new model to find cracks in encryption"
-  },
-  {
-   "title": "Nvidia、ウォール街金融取引でAnthropicへの170億ドルのチップ売却に近づく",
-   "link": "https://www.ft.com/content/37126882-07b0-4905-be2b-3f07de47f34e?syn-25a6b1a6=1",
-   "summary": "この契約は、ジェンセン・ファン氏がアポロ・グローバル、ブラックストーン、ゴールドマン・サックスなどと締結した契約の最初の部分となる。",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-17T04:06:40+09:00",
-   "lang": "en",
-   "title_orig": "Nvidia nears $17bn chip sale to Anthropic in Wall Street financing deal"
   },
   {
    "title": "国際関係,金融安定理事会による「2026年ノンバンク金融仲介に係るグローバル・モニタリングレポート」について公表しました。",
@@ -630,44 +845,12 @@
    "published": "2026-12-16T23:00:00+09:00"
   },
   {
-   "title": "情報漏えい パーク24に行政指導",
-   "link": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-16T21:23:30+09:00"
-  },
-  {
-   "title": "勤務時間外の連絡制限 実現する?",
-   "link": "https://news.yahoo.co.jp/pickup/6606477?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-16T19:09:20+09:00"
-  },
-  {
-   "title": "塩パン 韓国スタイルで再ブーム",
-   "link": "https://news.yahoo.co.jp/pickup/6606462?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-16T17:20:33+09:00"
-  },
-  {
    "title": "エーザイ 39年ぶりにトップ交代",
    "link": "https://news.yahoo.co.jp/pickup/6606460?source=rss",
    "summary": "",
    "source": "Yahoo!経済トピックス",
    "category": "編集部厳選",
    "published": "2026-12-16T17:08:36+09:00"
-  },
-  {
-   "title": "アシアナ航空 38年の歴史に幕",
-   "link": "https://news.yahoo.co.jp/pickup/6606461?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-16T17:01:29+09:00"
   },
   {
    "title": "業態別の日銀当座預金残高（11月）",
@@ -732,22 +915,6 @@
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-16T10:00:00+09:00"
-  },
-  {
-   "title": "企画競争情報",
-   "link": "https://www.mof.go.jp/application-contact/procurement/kikaku/index.htm",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-16T10:00:00+09:00"
-  },
-  {
-   "title": "貿易統計(令和8年11月分速報)【税関ホームページ】",
-   "link": "https://www.mof.go.jp/outside_link/20261215101304.html",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-16T08:50:00+09:00"
   },
   {
    "title": "AIで若手の雇用が「19％減」　DeNAデザイン責任者が語る、生き残る人の条件",
@@ -890,14 +1057,6 @@
    "published": "2026-12-15T17:00:00+09:00"
   },
   {
-   "title": "流動性供給(第467回)入札において追加発行した国債の銘柄",
-   "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261215a.htm",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-15T17:00:00+09:00"
-  },
-  {
    "title": "中国経済、主要経済指標が期待外れで11月も引き続き低迷",
    "link": "https://www.cnbc.com/2026/12/15/china-economy-retail-sales-november.html",
    "summary": "中国の投資不振は11月も続き、世界第2位の経済大国の主要経済指標は予想よりも悪かった。",
@@ -926,38 +1085,12 @@
    "published": "2026-12-15T08:50:00+09:00"
   },
   {
-   "title": "丸亀製麺「年収2000万円の店長」実現できるか？　発表から1年「社員の幸せ→店の繁盛」計画、どこで苦戦？",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/15/news014.html",
-   "summary": "省人化が進む外食業界で、あえて「人の力」に投資するトリドールホールディングス。方針を掲げてから1年、心的資本経営の成果と現在の課題に迫る。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-15T08:00:00+09:00"
-  },
-  {
    "title": "金融審議会「ディスクロージャーワーキング・グループ」（第８回）の開催について公表しました。",
    "link": "https://www.fsa.go.jp/news/r8/singi/20261221.html",
    "summary": "",
    "source": "金融庁",
    "category": "公的機関",
    "published": "2026-12-15T02:00:00+09:00"
-  },
-  {
-   "title": "JPモルガン・チェースのM&A責任者、AIインフラへの支出は来年頭打ちになる可能性があると語る",
-   "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-   "summary": "JPモルガンのグローバルM&A責任者のチャーリー・ブカート氏は、AIインフラへの支出は制約として頭打ちになる前に2027年に「最大速度」に達する可能性が高いと述べた",
-   "source": "CNBC",
-   "category": "海外金融",
-   "published": "2026-12-14T23:35:08+09:00",
-   "lang": "en",
-   "title_orig": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says"
-  },
-  {
-   "title": "日本銀行が保有する国債の銘柄別残高",
-   "link": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-14T17:00:00+09:00"
   }
  ]
 }
