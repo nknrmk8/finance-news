@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:58:31.488213+09:00",
+ "generated_at": "2026-12-20T23:02:15.492353+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -58,8 +58,124 @@
    "category": "海外金融"
   }
  ],
- "errors": [],
+ "errors": [
+  "ロイター: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
+  {
+   "title": "「これで夜も眠れなくなります」: 不正な AI エージェントが私の銀行口座と貯蓄を空にする可能性はあるでしょうか?",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "summary": "「私が言っているのは、銀行やその他の機関がサイバー攻撃を受けていることです。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-20T22:30:00+09:00",
+   "lang": "en",
+   "title_orig": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+  },
+  {
+   "title": "株価はちょうど調整領域を抜け出したところだ — それが強気派にとって実は悪いニュースである理由",
+   "link": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+   "summary": "逆張りアナリストは引き続き市場トレンドは下降傾向にあると信じている",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-20T22:00:00+09:00",
+   "lang": "en",
+   "title_orig": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls"
+  },
+  {
+   "title": "私の兄は破産しました。私の両親は85万ドルの家を彼に割引価格で売ります。反対するのは利己的でしょうか？",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "summary": "「父は糖尿病、母は関節炎を患っており、どちらも介護保険に加入していません。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-20T22:00:00+09:00",
+   "lang": "en",
+   "title_orig": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+  },
+  {
+   "title": "米国情報機関はセルビアの致命的な爆発でロシアを指摘",
+   "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+   "summary": "ベオグラードは、大統領選挙を前に16人が死亡した爆発事故について、伝統的な同盟国であるモスクワを非難することに消極的である",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-20T21:38:04+09:00",
+   "lang": "en",
+   "title_orig": "US intelligence points to Russia in deadly Serbian blast"
+  },
+  {
+   "title": "トランプ大統領の和平政策でロシアの新たな勢力圏への懸念が高まる",
+   "link": "https://www.wsj.com/finance/investing/trumps-peace-gambit-raises-fears-of-a-new-russian-sphere-of-influence-c97bc4e4?mod=rss_markets_main",
+   "summary": "さらに、記者は AI エージェントに投資ポートフォリオを管理させ、なぜ食肉加工業者がアメリカのプロテイン ブームを逃しているのかを確認しました。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-20T21:02:00+09:00",
+   "lang": "en",
+   "title_orig": "Trump’s Peace Gambit Raises Fears of a New Russian Sphere of Influence"
+  },
+  {
+   "title": "マンチェスター・ユナイテッドの衰退の経済学",
+   "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+   "summary": "サッカー界の巨人の崩壊で、生産機能の破壊によるコストが明らかになった",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-20T21:00:01+09:00",
+   "lang": "en",
+   "title_orig": "The economics of Manchester United’s decline"
+  },
+  {
+   "title": "OpenAIは将来への疑念が高まる中、貸し手からのより厳しい要求に直面している",
+   "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+   "summary": "ChatGPT メーカーは損失と出費が膨れ上がったため、より厳しい条件を提示されている",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-20T20:00:01+09:00",
+   "lang": "en",
+   "title_orig": "OpenAI faces harsher demands from lenders as doubts about its future grow"
+  },
+  {
+   "title": "帰省時の費用負担 親側のモヤモヤ",
+   "link": "https://news.yahoo.co.jp/pickup/6606975?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-20T19:43:19+09:00"
+  },
+  {
+   "title": "ナイキの復活はまだ未知数",
+   "link": "https://www.wsj.com/business/retail/nikes-comeback-remains-a-shot-in-the-dark-a8204beb?mod=rss_markets_main",
+   "summary": "このスポーツウェア会社は最終的な再建を目指しているが、その計画は詳細が明らかになっていない。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-20T19:30:00+09:00",
+   "lang": "en",
+   "title_orig": "Nike’s Comeback Remains a Shot in the Dark"
+  },
+  {
+   "title": "予防的通行止めも 各地の交通情報",
+   "link": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-20T18:08:13+09:00"
+  },
+  {
+   "title": "イスラエルで反政府デモが暴力化、数十人が負傷",
+   "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+   "summary": "ベンヤミン・ネタニヤフ首相の支持者らが警察と衝突、主要高速道路を封鎖し放火",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-20T17:41:59+09:00",
+   "lang": "en",
+   "title_orig": "Dozens injured in Israel as anti-government protests turn violent"
+  },
+  {
+   "title": "若手に社宅好評 他企業とシェアも",
+   "link": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-20T17:01:05+09:00"
+  },
   {
    "title": "【まとめてわかる】麻生コンクリート工業の不正、広がり・安全性は",
    "link": "https://www.asahi.com/articles/ASVDL0D9HVDLTIPE001M.html?ref=rss",
@@ -93,16 +209,6 @@
    "published": "2026-12-20T14:23:58+09:00"
   },
   {
-   "title": "感謝の気持ちはありきたりなものである必要はない",
-   "link": "https://www.ft.com/content/c6c96241-599a-4dd7-ac33-cf2b481f24d3?syn-25a6b1a6=1",
-   "summary": "自分の人生を最大限に活用する能力の一部は自分自身の手にかかっているということを思い出すのに良い時期です。",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-20T14:00:11+09:00",
-   "lang": "en",
-   "title_orig": "Gratitude doesn’t have to be a platitude"
-  },
-  {
    "title": "フォアグラ、七面鳥、そして政治：フランス、分裂をもたらすクリスマスに向けて準備を整える",
    "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
    "summary": "2027年大々的に行われる大統領選挙に先立ち、大統領候補らが支持者らを集めて祝賀ディナーテーブルでの討論会に臨む",
@@ -113,14 +219,14 @@
    "title_orig": "Foie gras, turkey and politics: France gears up for divisive Christmas"
   },
   {
-   "title": "イランが攻撃を強化する中、船主らは安全を求めてインドの港に期待",
-   "link": "https://www.ft.com/content/07ab6838-53b8-4cab-9712-bc8368fa07ff?syn-25a6b1a6=1",
-   "summary": "首長国沿岸沖でのストライキの増加により、中東の貨物を輸送するためのより遠方の場所への需要が増加",
+   "title": "欧州はAI革命による税収への脅威を警告",
+   "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+   "summary": "政府は、より多くの仕事が自動化された場合に労働収入をどのように代替するかを「緊急に」計画する必要があると専門家が警告",
    "source": "Financial Times",
    "category": "海外金融",
-   "published": "2026-12-20T14:00:11+09:00",
+   "published": "2026-12-20T14:00:02+09:00",
    "lang": "en",
-   "title_orig": "Shipowners look to Indian ports for safety as Iran steps up attacks"
+   "title_orig": "Europe warned of threat to tax revenues from AI revolution"
   },
   {
    "title": "イランがどう反撃したか",
@@ -143,16 +249,6 @@
    "title_orig": "Year in a word: P(doom)"
   },
   {
-   "title": "政府系ファンド、新税を前に英国の不動産投資を見直す",
-   "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
-   "summary": "ノルウェーのノルジェス投資銀行やシンガポールのGICなどの不動産大手投資家が将来のプロジェクトへの影響を検討",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-20T14:00:02+09:00",
-   "lang": "en",
-   "title_orig": "Sovereign wealth funds review UK property investments ahead of new tax"
-  },
-  {
    "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
    "link": "https://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html?ref=rss",
    "summary": "",
@@ -169,28 +265,12 @@
    "published": "2026-12-20T13:05:32+09:00"
   },
   {
-   "title": "置き配指針案 利用者から不安の声",
-   "link": "https://news.yahoo.co.jp/pickup/6606922?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-20T12:22:49+09:00"
-  },
-  {
    "title": "AIはブランディングにも使える! 業務効率アップだけじゃない？　中小企業がAIを使う知られざる理由 | ライフ | 東洋経済オンライン",
    "link": "https://toyokeizai.net/articles/-/967427?utm_source=rss&utm_medium=http&utm_campaign=link_back",
    "summary": "AIは単なる業務効率化のツールではなく､中小企業のブランド価値を劇的に高める強力なパートナーです。控えめな経営者が多い日本で､AIが自社の魅力を言語化し発信をサポート。AI時代のブランディング戦略､…",
    "source": "東洋経済オンライン",
    "category": "経済専門メディア",
    "published": "2026-12-20T12:00:00+09:00"
-  },
-  {
-   "title": "高速道路の一部で予防的通行止め",
-   "link": "https://news.yahoo.co.jp/pickup/6606915?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-20T11:45:00+09:00"
   },
   {
    "title": "米オラクル最新決算､クラウドインフラ事業が絶好調　前倒し納入が進み､資金の手当ても完了 | 政治・経済・投資 | 東洋経済オンライン",
@@ -215,14 +295,6 @@
    "source": "Yahoo!経済トピックス",
    "category": "編集部厳選",
    "published": "2026-12-20T10:57:18+09:00"
-  },
-  {
-   "title": "東京メトロ ゲームで駅点検の実験",
-   "link": "https://news.yahoo.co.jp/pickup/6606904?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-20T10:08:34+09:00"
   },
   {
    "title": "王ちゃんと2人で巨人の大砲になってくれ…《監督就任2年目の長嶋茂雄》が張本勲に移籍を決断させた劇的な舞台裏 | ライフ | 東洋経済オンライン",
@@ -373,16 +445,6 @@
    "published": "2026-12-20T07:30:00+09:00"
   },
   {
-   "title": "2028年の影のキャンペーンが激化する中、バンス氏とルビオ氏はトランプ氏から離れていく",
-   "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-   "summary": "副大統領と国務長官、不人気政権の要職を歴任しながら出馬の可能性への基礎を築く",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-20T07:08:57+09:00",
-   "lang": "en",
-   "title_orig": "Vance and Rubio pivot away from Trump as 2028 shadow campaign heats up"
-  },
-  {
    "title": "「妻は、私が彼にお金をあげるのは愚かだと思っています。」: 私の兄は子供たちにクリスマスプレゼントを買うために 2,000 ドルが必要です。はいと言いますか？",
    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
    "summary": "「彼は3月末までに全額返済すると約束してくれました。」",
@@ -391,26 +453,6 @@
    "published": "2026-12-20T07:00:00+09:00",
    "lang": "en",
    "title_orig": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?"
-  },
-  {
-   "title": "私の兄は破産しました。私の両親は85万ドルの家を彼に割引価格で売ります。反対するのは利己的でしょうか？",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "summary": "「父は糖尿病、母は関節炎を患っており、どちらも介護保険に加入していません。」",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T07:00:00+09:00",
-   "lang": "en",
-   "title_orig": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
-  },
-  {
-   "title": "「これで夜も眠れなくなります」: 不正な AI エージェントが私の銀行口座と貯蓄を空にする可能性はあるでしょうか?",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "summary": "「私が言っているのは、銀行やその他の機関がサイバー攻撃を受けていることです。」",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T06:30:00+09:00",
-   "lang": "en",
-   "title_orig": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
   },
   {
    "title": "関西財界、20日から訪中団を派遣　日中関係先行きの好例になるか",
@@ -449,26 +491,6 @@
    "published": "2026-12-20T04:31:00+09:00",
    "lang": "en",
    "title_orig": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
-  },
-  {
-   "title": "有線ヘッドフォンとデジタルカメラが再び欲しいものリストの上位にランクインしています。なぜ「レトロテック」の復活はまだ始まったばかりなのか。",
-   "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-   "summary": "Z 世代の買い物客の 78% は、このホリデーにノスタルジックで画面のないギフトを望んでいます。私たちがレトロなデバイスやアナログなものに回帰する理由はここにあります。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T00:13:00+09:00",
-   "lang": "en",
-   "title_orig": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning."
-  },
-  {
-   "title": "中国、「デューン：パート３」の初回上映を中止",
-   "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-   "summary": "キャンセルは、映画の衣装はダライ・ラマの法衣からインスピレーションを得たと述べた衣装デザイナーとのインタビューに関連していた",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-19T20:39:02+09:00",
-   "lang": "en",
-   "title_orig": "China pulls first screenings of ‘Dune: Part Three’"
   },
   {
    "title": "ファミマのプリントアプリに不正アクセス　印刷情報36万件、漏洩か",
@@ -595,26 +617,6 @@
    "published": "2026-12-19T07:24:00+09:00",
    "lang": "en",
    "title_orig": "Auto & Transport Roundup: Market Talk"
-  },
-  {
-   "title": "消費者とAIに対するセンチメントが改善する中、米国株は上昇幅を拡大",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b?mod=rss_markets_main",
-   "summary": "米国株は消費者心理の改善と人工知能に対する新たな楽観的な見方を受けて好調で今週を終えた。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-19T06:49:00+09:00",
-   "lang": "en",
-   "title_orig": "U.S. Stocks Extend Rally Amid Improving Consumer and AI Sentiment"
-  },
-  {
-   "title": "米国債利回りはほぼ変わらず、欧州国債利回りは低下",
-   "link": "https://www.wsj.com/finance/investing/u-s-treasury-yields-little-changed-european-bond-yields-fall-8f0daa6e?mod=rss_markets_main",
-   "summary": "投資家がホリデーシーズン前後の取引の静穏化を予想していたため、米国債利回りはほとんど変化しなかったが、ユーロ圏と英国の国債利回りは上昇した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-19T06:34:00+09:00",
-   "lang": "en",
-   "title_orig": "U.S. Treasury Yields Little Changed, European Bond Yields Fall"
   },
   {
    "title": "ニューヨーク連銀のウィリアムズ総裁、AI主導のインフレにはより高い金利が必要になる可能性が高いと発言",
@@ -895,32 +897,6 @@
    "published": "2026-12-17T23:30:01+09:00",
    "lang": "en",
    "title_orig": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents"
-  },
-  {
-   "title": "新興のサイバーセキュリティ企業は、AI を活用したサイバー攻撃との戦いで優位に立つ可能性があります。その理由は次のとおりです",
-   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-   "summary": "Threat PointのZulfikar氏によると、小規模企業は単なるインフラストラクチャではなくビジネスソフトウェアをターゲットにした侵害を防ぐソリューションを開発している",
-   "source": "CNBC",
-   "category": "海外金融",
-   "published": "2026-12-17T22:51:23+09:00",
-   "lang": "en",
-   "title_orig": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why"
-  },
-  {
-   "title": "金融庁広報誌アクセスＦＳＡ第280号（2026年12月号）を発行しました。",
-   "link": "https://www.fsa.go.jp/access/index.html",
-   "summary": "",
-   "source": "金融庁",
-   "category": "公的機関",
-   "published": "2026-12-17T19:30:00+09:00"
-  },
-  {
-   "title": "「AI等の健全な利活用の推進に関する研究会」（第２回）議事次第について公表しました。",
-   "link": "https://www.fsa.go.jp/singi/ai_2026/shiryou/20261216.html",
-   "summary": "",
-   "source": "金融庁",
-   "category": "公的機関",
-   "published": "2026-12-17T19:00:00+09:00"
   }
  ]
 }
