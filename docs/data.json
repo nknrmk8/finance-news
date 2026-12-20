@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T23:02:15.492353+09:00",
+ "generated_at": "2026-12-21T03:18:00.152026+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -58,9 +58,7 @@
    "category": "海外金融"
   }
  ],
- "errors": [
-  "ロイター: HTTP Error 429: Too Many Requests"
- ],
+ "errors": [],
  "items": [
   {
    "title": "「これで夜も眠れなくなります」: 不正な AI エージェントが私の銀行口座と貯蓄を空にする可能性はあるでしょうか?",
@@ -68,9 +66,59 @@
    "summary": "「私が言っているのは、銀行やその他の機関がサイバー攻撃を受けていることです。」",
    "source": "MarketWatch",
    "category": "海外金融",
-   "published": "2026-12-20T22:30:00+09:00",
+   "published": "2026-12-21T02:05:00+09:00",
    "lang": "en",
    "title_orig": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
+  },
+  {
+   "title": "私の兄は破産しました。私の両親は85万ドルの家を彼に割引価格で売ります。反対するのは利己的でしょうか？",
+   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+   "summary": "「父は糖尿病、母は関節炎を患っており、どちらも介護保険に加入していません。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-21T01:45:00+09:00",
+   "lang": "en",
+   "title_orig": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
+  },
+  {
+   "title": "マイクロンがどのようにしてアメリカ最大の金儲けの一つに変貌したか ― 3 つのグラフで見る",
+   "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+   "summary": "S&P 500 の中で、来年マイクロンよりも多くの営業利益を達成する見込みがあるのはエヌビディアだけです。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-21T00:01:00+09:00",
+   "lang": "en",
+   "title_orig": "How Micron morphed into one of America’s biggest moneymakers — in three charts"
+  },
+  {
+   "title": "株価は、ここ18年間で見られなかったようなクリスマスの奇跡を起こすことができるだろうか？",
+   "link": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+   "summary": "投資家がクリスマスに望むのは、12月に損益分岐点になることだけだ。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-20T23:59:00+09:00",
+   "lang": "en",
+   "title_orig": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?"
+  },
+  {
+   "title": "私は45歳で500万ドルを抱えて退職しましたが、借金はありませんでした。ビジネスクラスの旅行で散財することしか正当化できないのはなぜでしょうか?",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "summary": "「支出について頭が整理できません。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-20T23:00:00+09:00",
+   "lang": "en",
+   "title_orig": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
+  },
+  {
+   "title": "仮想通貨億万長者の突然の死で財産も会社も宙ぶらりんに",
+   "link": "https://www.wsj.com/finance/a-crypto-billionaires-sudden-death-has-left-his-fortune-and-company-in-limbo-76f97229?mod=rss_markets_main",
+   "summary": "Ondo Finance の創設者である Nate Allman の財産をめぐる争いにより、彼の家族、元同僚、友人が互いに争うことになりました。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-20T23:00:00+09:00",
+   "lang": "en",
+   "title_orig": "A Crypto Billionaire’s Sudden Death Has Left His Fortune and Company in Limbo"
   },
   {
    "title": "株価はちょうど調整領域を抜け出したところだ — それが強気派にとって実は悪いニュースである理由",
@@ -81,16 +129,6 @@
    "published": "2026-12-20T22:00:00+09:00",
    "lang": "en",
    "title_orig": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls"
-  },
-  {
-   "title": "私の兄は破産しました。私の両親は85万ドルの家を彼に割引価格で売ります。反対するのは利己的でしょうか？",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "summary": "「父は糖尿病、母は関節炎を患っており、どちらも介護保険に加入していません。」",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T22:00:00+09:00",
-   "lang": "en",
-   "title_orig": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?"
   },
   {
    "title": "米国情報機関はセルビアの致命的な爆発でロシアを指摘",
@@ -239,14 +277,14 @@
    "title_orig": "How Iran fought back"
   },
   {
-   "title": "今年を一言で表すと: P(ドゥーム)",
-   "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
-   "summary": "AI 黙示録から人類が生き残る可能性を評価する準統計的な試み",
+   "title": "駐ワシントンのウクライナ大使になりたい人はいない",
+   "link": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
+   "summary": "トランプ大統領の行動は、ゼレンスキー氏が外交上の最も重要なポストの一つに就くのに苦労していることを意味している",
    "source": "Financial Times",
    "category": "海外金融",
    "published": "2026-12-20T14:00:02+09:00",
    "lang": "en",
-   "title_orig": "Year in a word: P(doom)"
+   "title_orig": "No one wants to be Ukraine’s ambassador to Washington"
   },
   {
    "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
@@ -463,36 +501,6 @@
    "published": "2026-12-20T06:00:00+09:00"
   },
   {
-   "title": "私は45歳で500万ドルを抱えて退職しましたが、借金はありませんでした。ビジネスクラスの旅行で散財することしか正当化できないのはなぜでしょうか?",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "summary": "「支出について頭が整理できません。」",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T05:15:00+09:00",
-   "lang": "en",
-   "title_orig": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?"
-  },
-  {
-   "title": "私の亡き母は10年前、2万ドルのジュエリーコレクションを私に約束してくれました。今、妹はそれが私のものであるという証拠を求めています。",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "summary": "「個人的な理由で宝石箱を父の家に置き忘れてきました」",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T05:00:00+09:00",
-   "lang": "en",
-   "title_orig": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine."
-  },
-  {
-   "title": "BofAによると、サイバーセキュリティ株がほぼあらゆるシナリオで勝つために構築された「対AI取引」である理由",
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "summary": "「AI支出が加速しても、横ばいしても、減速しても、需要は変わらない。なぜなら、有能なモデルが攻撃者の手に渡らないからである」とアナリストは言う。",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-20T04:31:00+09:00",
-   "lang": "en",
-   "title_orig": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA"
-  },
-  {
    "title": "ファミマのプリントアプリに不正アクセス　印刷情報36万件、漏洩か",
    "link": "https://www.asahi.com/articles/ASVDM1GDYVDMULFA003M.html?ref=rss",
    "summary": "",
@@ -607,16 +615,6 @@
    "published": "2026-12-19T07:36:00+09:00",
    "lang": "en",
    "title_orig": "Yen Consolidates Ahead of BOJ’s Rate Decision"
-  },
-  {
-   "title": "自動車と交通機関のまとめ: マーケットトーク",
-   "link": "https://www.wsj.com/business/earnings/auto-transport-roundup-market-talk-c9dc40d1?mod=rss_markets_main",
-   "summary": "基本的な資料を網羅した最新のマーケット トークで、Uber、Volvo などに関する洞察を見つけてください。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-19T07:24:00+09:00",
-   "lang": "en",
-   "title_orig": "Auto & Transport Roundup: Market Talk"
   },
   {
    "title": "ニューヨーク連銀のウィリアムズ総裁、AI主導のインフレにはより高い金利が必要になる可能性が高いと発言",
@@ -887,16 +885,6 @@
    "published": "2026-12-18T04:40:59+09:00",
    "lang": "en",
    "title_orig": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat"
-  },
-  {
-   "title": "JPモルガンの超富裕層向け銀行家たちはAIエージェントの小軍を獲得している",
-   "link": "https://www.cnbc.com/2026/12/17/jpmorgan-wealth-management-ai-agents.html",
-   "summary": "JPモルガンは、トップバンカーの行動を模倣するように設計されたシステムから、約1万1000人のウェルスアドバイザーのそれぞれに25人以上のAIエージェントを与えている。",
-   "source": "CNBC",
-   "category": "海外金融",
-   "published": "2026-12-17T23:30:01+09:00",
-   "lang": "en",
-   "title_orig": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents"
   }
  ]
 }
