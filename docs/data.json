@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T06:48:18.742785+09:00",
+ "generated_at": "2026-12-21T09:48:25.438945+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -58,8 +58,114 @@
    "category": "海外金融"
   }
  ],
- "errors": [],
+ "errors": [
+  "日本銀行: not well-formed (invalid token): line 10, column 69"
+ ],
  "items": [
+  {
+   "title": "貸金業者 20年前の10分の1に減少",
+   "link": "https://news.yahoo.co.jp/pickup/6607028?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-21T09:34:02+09:00"
+  },
+  {
+   "title": "国債金利情報(令和8年12月18日)",
+   "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-21T09:30:00+09:00"
+  },
+  {
+   "title": "30歳で突然の｢甲状腺がん｣宣告､手術と放射線治療…絶望の淵から病前より13秒速くNYマラソンを完走したランナーの軌跡 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967768?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "マラソンで栄光をつかんだ矢先に下された､まさかの甲状腺がん宣告。2度の手術と孤独な放射線治療､心身の苦痛と向き合う日々を経て､筆者はどのようにして再び走る力を取り戻したのでしょうか。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T09:00:00+09:00"
+  },
+  {
+   "title": "｢わかりやすくまとめて｣｢早めに進めて｣が全然伝わらない！ 経験豊富な管理職ほど陥りがちな\"若手への伝え方\"の盲点 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967072?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "上司は｢わかりやすい資料｣の完成形まで思い描いて指示したのに､部下の資料は期待と違った。原因は部下の理解力ではありません。経験を積んだ上司ほど言葉にしていない､指示の裏側にあるものとは――。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T08:30:00+09:00"
+  },
+  {
+   "title": "廃炉決定までに１．１兆円　大半を納税者負担―もんじゅ、成果乏しく・検査院",
+   "link": "https://www.jiji.com/jc/article?k=2026122000244&g=soc&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-21T08:21:00+09:00"
+  },
+  {
+   "title": "NISAとiDeCoを組み合わせれば老後はこわくない《iDeCoだけにあってNISAにはないスイッチングとは？》 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/966478?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "2026年12月､大きく制度が変わったiDeCo。上限額の拡大や加入可能年齢の延長など､より使いやすくなった一方で｢NISAだけで十分？｣と迷う声も。本記事では､iDeCoとNISAの違いや賢い使い…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T08:00:00+09:00"
+  },
+  {
+   "title": "セブンティーンアイス売上増 なぜ",
+   "link": "https://news.yahoo.co.jp/pickup/6607012?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-21T07:40:34+09:00"
+  },
+  {
+   "title": "関東で雪 高速・物流などへの影響",
+   "link": "https://news.yahoo.co.jp/pickup/6607014?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-21T07:37:39+09:00"
+  },
+  {
+   "title": "6万円割れからの自律反発だけでは限界､2027年｢日経平均7万4000円｣達成への｢3つの条件｣とは何か | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968063?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "日経平均株価はメジャーSQ後に自律反発し､上昇の兆しを見せています。しかし､真に上昇するために3つの要素が整うかがカギだと言います。2027年､長期上昇相場の土台は築かれるのでしょうか。（このリード…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T07:30:00+09:00"
+  },
+  {
+   "title": "【希望者殺到】登校率52％→82％の都内公立中､｢授業2割減｣｢自由進度学習｣…不登校36万人時代に問う学校の当たり前 | キャリア・教育 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967496?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "学校に通えなくなった子どもたちも｢ぜひ入学したい｣と集まる公立中学校が､世田谷区に新設されました。独自のカリキュラムや柔軟な環境が注目を集めていますが､取材を進める中､これからの公教育に必要なことも…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T07:30:00+09:00"
+  },
+  {
+   "title": "防衛増税、与党に早くも慎重論　来年末へ安定財源探し",
+   "link": "https://www.jiji.com/jc/article?k=2026122000225&g=pol&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-21T07:02:00+09:00"
+  },
+  {
+   "title": "【相談】｢兄は中受､弟はしない方向だけど教育費は同額かける？｣兄弟格差に悩む母親への答え…その\"方向\"は誰が決めたか | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967440?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "中学受験に挑む兄と､現時点では受験しない弟――兄弟で教育費をどう分けるべきか悩む親御さんは多いもの。大切なのは､金額の平等ではなく｢子ども一人ひとりに寄り添い､納得のいく選択肢を用意できるか｣。親子…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T07:00:00+09:00"
+  },
+  {
+   "title": "東大阪市の物流会社が“100種類のシステム”を内製!?　「自社エンジニアの採用」にこだわるワケ",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/21/news009.html",
+   "summary": "取引先約100社ごとに自社製の倉庫管理システムを開発・運用する三協。なぜ、内製化にこだわるのか。地域の中小企業が強みを武器に、商圏を全国へと拡大している。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-21T07:00:00+09:00"
+  },
   {
    "title": "意見 |メインストリートの連邦準備制度",
    "link": "https://www.wsj.com/opinion/kevin-warsh-federal-reserve-fed-put-main-street-d613296d?mod=rss_markets_main",
@@ -183,54 +289,6 @@
    "published": "2026-12-21T06:00:00+09:00"
   },
   {
-   "title": "楽観的と言われがちな政府の経済見通し､民間予測とどちらが当たる？堺屋氏の努力むなしく…46年分のデータで勝敗明確 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967795?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "年末に話題となる経済予測。しかし､その精度はどれほど信頼できるものなのでしょうか。長年のデータをもとに政府や民間調査機関の予測が実際とどれほどズレたかを徹底検証。予測が企業経営や資産運用に与える影響…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-21T06:00:00+09:00"
-  },
-  {
-   "title": "【独占】｢小売りは止まると死ぬ｣｢再編はいや応なしに進む｣…大型M&Aで爆走するドンキのPPIH社長が明かす生存戦略 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967516?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "――PPIHでは2026年、オリンピックグループに日本トイザらスと、大型買収が続きました。タイミングが重なった面もあるが、19年のユニー買収以降、成功も失敗も含めてノウハウを積み上げてきた。今すぐ次…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-21T06:00:00+09:00"
-  },
-  {
-   "title": "東芝､中部電､新東海製紙が実証､日本発｢岩石蓄熱｣技術は飛躍できるか？　熱需要の多い重厚長大産業の脱炭素化に照準 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967476?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "再生可能エネルギー（再エネ）由来の電力を熱に変換して岩石の中にため、必要な時に取り出して使うという新たなエネルギー技術が注目されている。「岩石蓄熱」と呼ばれる技術を用いたエネルギーマネジメント（需給…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-21T06:00:00+09:00"
-  },
-  {
-   "title": "【クラファン･うぶごえ未払い問題】法人口座の残高は｢0円｣　取引記録を独自入手　\"自転車操業\"の果てに限界か | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967349?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "クラウドファンディング（CF）サイト「うぶごえ」の支援金未払い問題で、運営会社のうぶごえ（サービス名と区別するため以下、うぶごえ社）の資金繰りが、遅くとも2024年末時点で厳しい状況に陥っていたこと…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-21T06:00:00+09:00"
-  },
-  {
-   "title": "いきなり!ステーキ｢あの大量閉店｣からV字復活　490店→171店の危機も｢立ち食い＆量り売り｣捨てた覚悟の\"分岐点\" | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967626?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "急成長と過度な店舗拡大､コロナ危機を経て揺れ動いた｢いきなり！ステーキ｣。大量閉店や値上げ､業態改革の荒療治を経て､黒字へと転換しつつあります。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-21T05:45:00+09:00"
-  },
-  {
-   "title": "ホルムズ危機でエネオスなど石油元売りは最高益､27年は反動で真価問われる､INPEX上田社長｢脱中東ではなく脱ホルムズ｣ | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967828?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "エネオスHDなど石油元売り3社は､原油高と輸出に支えられ､2026年4〜9月期に過去最高益を記録しました。27年は危機の果実を将来の柱に変えられるかが焦点です。資源開発最大手INPEXの上田隆之社長…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-21T05:35:00+09:00"
-  },
-  {
    "title": "「ドゥームズデイ」はディズニーの高齢化したアベンジャーズを救うのに十分な大ヒットとなったのだろうか？",
    "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
    "summary": "ハリウッドのスタジオがスーパーヒーローシリーズからの収益に依存し続けることができるかどうかについては疑問が残る",
@@ -267,6 +325,16 @@
    "published": "2026-12-21T03:28:16+09:00",
    "lang": "en",
    "title_orig": "US intelligence points to Russia in deadly Serbian blast"
+  },
+  {
+   "title": "中国のAI産業は暗い雰囲気にある",
+   "link": "https://www.ft.com/content/24659e1c-618d-406c-94f8-df24e8de44bd?syn-25a6b1a6=1",
+   "summary": "挫折により、ますます強力になるアメリカのモデルに追いつく能力が著しく損なわれた",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-21T03:00:01+09:00",
+   "lang": "en",
+   "title_orig": "China’s AI industry is in a dark mood"
   },
   {
    "title": "クリスマスに飛行機で帰国する人の記録的な数",
@@ -397,14 +465,6 @@
    "title_orig": "Nike’s Comeback Remains a Shot in the Dark"
   },
   {
-   "title": "予防的通行止めも 各地の交通情報",
-   "link": "https://news.yahoo.co.jp/pickup/6606963?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-20T18:08:13+09:00"
-  },
-  {
    "title": "若手に社宅好評 他企業とシェアも",
    "link": "https://news.yahoo.co.jp/pickup/6606957?source=rss",
    "summary": "",
@@ -429,14 +489,6 @@
    "published": "2026-12-20T14:35:41+09:00"
   },
   {
-   "title": "物価高で限界 閉店決めた洋菓子店",
-   "link": "https://news.yahoo.co.jp/pickup/6606932?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-20T14:23:58+09:00"
-  },
-  {
    "title": "フォアグラ、七面鳥、そして政治：フランス、分裂をもたらすクリスマスに向けて準備を整える",
    "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
    "summary": "2027年大々的に行われる大統領選挙に先立ち、大統領候補らが支持者らを集めて祝賀ディナーテーブルでの討論会に臨む",
@@ -445,16 +497,6 @@
    "published": "2026-12-20T14:00:11+09:00",
    "lang": "en",
    "title_orig": "Foie gras, turkey and politics: France gears up for divisive Christmas"
-  },
-  {
-   "title": "欧州はAI革命による税収への脅威を警告",
-   "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-   "summary": "政府は、より多くの仕事が自動化された場合に労働収入をどのように代替するかを「緊急に」計画する必要があると専門家が警告",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-20T14:00:02+09:00",
-   "lang": "en",
-   "title_orig": "Europe warned of threat to tax revenues from AI revolution"
   },
   {
    "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
@@ -471,14 +513,6 @@
    "source": "Yahoo!経済トピックス",
    "category": "編集部厳選",
    "published": "2026-12-20T10:57:18+09:00"
-  },
-  {
-   "title": "車のドアパンチ 約半数泣き寝入り",
-   "link": "https://news.yahoo.co.jp/pickup/6606902?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-20T09:47:36+09:00"
   },
   {
    "title": "子のいない共稼ぎ夫婦の夫が早世　「がめつい嫁」義親と相続争い",
@@ -709,14 +743,6 @@
    "published": "2026-12-18T18:30:00+09:00"
   },
   {
-   "title": "総裁記者会見（12月18日）動画の配信開始",
-   "link": "http://www.boj.or.jp/about/release/sousaidouga.htm",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-18T16:50:00+09:00"
-  },
-  {
    "title": "第１回 首都圏空港物流ワーキンググループ（令和８年12月18日）　配付資料",
    "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html",
    "summary": "",
@@ -789,30 +815,6 @@
    "published": "2026-12-18T14:45:00+09:00"
   },
   {
-   "title": "金融市場調節方針の変更について",
-   "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-18T12:40:00+09:00"
-  },
-  {
-   "title": "「補完当座預金制度基本要領」の一部改正について",
-   "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-18T12:08:00+09:00"
-  },
-  {
-   "title": "（参考）金融市場調節方針の変更（2026年12月金融政策決定会合）",
-   "link": "http://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218b.pdf",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-18T11:53:00+09:00"
-  },
-  {
    "title": "入札、落札結果情報（物品・役務）",
    "link": "https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm",
    "summary": "",
@@ -835,38 +837,6 @@
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-18T10:00:00+09:00"
-  },
-  {
-   "title": "第10回日EU税関協力合同委員会、EU税関改革セミナーを実施しました",
-   "link": "https://www.mof.go.jp/policy/customs_tariff/trade/international/conference/ka20261217.html",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-18T09:30:00+09:00"
-  },
-  {
-   "title": "国債金利情報(令和8年12月17日)",
-   "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
-   "summary": "",
-   "source": "財務省",
-   "category": "公的機関",
-   "published": "2026-12-18T09:30:00+09:00"
-  },
-  {
-   "title": "報告省令レート（1月分）",
-   "link": "http://www.boj.or.jp/about/services/tame/tame_rate/syorei/hou2701.htm",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-18T09:00:00+09:00"
-  },
-  {
-   "title": "基準外国為替相場及び裁定外国為替相場（1月分）",
-   "link": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2701.htm",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-18T09:00:00+09:00"
   }
  ]
 }
