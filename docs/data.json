@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T03:10:10.188845+09:00",
+ "generated_at": "2026-12-29T10:47:38.961280+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -61,113 +61,378 @@
  "errors": [],
  "items": [
   {
-   "title": "リスクオフセンチメントの中でシンガポールドルは若干下落",
-   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-vs-dollar-but-wide-u-s-japan-rate-differential-may-weigh-d08defed?mod=rss_markets_main",
-   "summary": "アジア時間の取引では、リスクオフムードの中、シンガポールドルは米国ドルに対して若干下落した。",
+   "title": "金の上昇。市場の注目はFRB議事録に向かう",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-rises-market-attention-turns-to-fed-minutes-599f0e2f?mod=rss_markets_main",
+   "summary": "アジア貿易で得られた金。金相場は最近低迷しているが、インドの小売需要と世界的な金に裏付けられた上場投資信託（ETF）の流入が下支えする可能性がある。",
    "source": "WSJ マーケット",
    "category": "海外金融",
-   "published": "2026-12-29T02:51:00+09:00",
+   "published": "2026-12-29T10:44:00+09:00",
    "lang": "en",
-   "title_orig": "Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment"
+   "title_orig": "Gold Rises; Market Attention Turns to Fed Minutes"
   },
   {
-   "title": "Trump’s Cuban strikes draw outrage from US lawmakers",
+   "title": "年末年始こそ見直したい｢睡眠｣の怖さ　たった1晩の寝不足で肥満･糖尿病リスク増…北欧流《寝るだけじゃない回復法》 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968238?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "年末年始の長期休み､つい｢寝だめ｣で過ごしていませんか？　本当に心身を回復させるには｢ただ眠る｣だけでは不十分。スウェーデンの専門家が提唱する6つの回復習慣や､国家疫学者の意外なストレス対処法を通じ…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T10:30:00+09:00"
+  },
+  {
+   "title": "今年最も人気のあるマネタリストの手紙は、70代のウォルマート従業員からのものでした",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "summary": "他に人気のあった手紙は、社会保障の将来やイタリアへの8,000ドル旅行をめぐる夫婦喧嘩に関するものだった。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-29T10:30:00+09:00",
+   "lang": "en",
+   "title_orig": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
+  },
+  {
+   "title": "トレーダーらが米国の対キューバ攻撃を評価し、アジア通貨は堅調に",
+   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
+   "summary": "トレーダーらが米国のキューバ攻撃を評価する中、アジア通貨は対ドルで堅調となった。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-29T10:27:00+09:00",
+   "lang": "en",
+   "title_orig": "Asian Currencies Consolidate as Traders Assess U.S. Strike on Cuba"
+  },
+  {
+   "title": "米国の対キューバ攻撃がエスカレートしないとの期待で日経平均は0.7％上昇",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-rises-0-7-on-hopes-u-s-strike-on-cuba-wont-escalate-e04bfe24?mod=rss_markets_main",
+   "summary": "米国のキューバ攻撃が大規模な紛争に発展しないとの期待から、日経平均株価は序盤の取引で０．７％上昇した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-29T10:24:00+09:00",
+   "lang": "en",
+   "title_orig": "Nikkei Rises 0.7% on Hopes U.S. Strike on Cuba Won’t Escalate"
+  },
+  {
+   "title": "私の兄は父を引き取って、今、私の妹たちを実家から追い出しています。私に何ができる？",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "summary": "「彼は彼らに2027年3月までの退去猶予を与えた。」",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-29T10:15:00+09:00",
+   "lang": "en",
+   "title_orig": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?"
+  },
+  {
+   "title": "2026年の中国株式市場は「まったく残忍な」ハイテク株下落に見舞われる",
+   "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+   "summary": "CSI 300指数はパンデミック以来最大の年間下落傾向にある",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-29T10:00:01+09:00",
+   "lang": "en",
+   "title_orig": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026"
+  },
+  {
+   "title": "食品の値上げ1～3月は前年の3倍　消費減税前の「駆け込み」強まる",
+   "link": "https://www.asahi.com/articles/ASVDX3G3NVDXULFA003M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-29T10:00:00+09:00"
+  },
+  {
+   "title": "年明けに値上げの波「減税効果なくなる」消費者もスーパーも募る不安",
+   "link": "https://www.asahi.com/articles/ASVDX3H7QVDXULFA003M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-29T10:00:00+09:00"
+  },
+  {
+   "title": "死ぬのがあまり嫌ではなくなった\"戦う哲学者\"が､じわじわとわかるようになった｢私はこの体の中にいる｣という幻想（再配信） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967681?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "体と心の不自由さ､孤独､老いの現実を抱えながら､それでも｢私｣とは何か､自分自身の存在を深く問い続ける中島義道氏。哲学や宗教､言葉の本質に向き合い､本当の｢私｣とは何かを模索します。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T10:00:00+09:00"
+  },
+  {
+   "title": "2020→2025年｢人口減少率が高い自治体｣ランキング…国勢調査の結果で判明した\"厳しい実態\"（再配信） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967677?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "2025年国勢調査の確定値をもとに､全国の市区町村で最も人口減少率が高かった街をランキング形式で紹介します。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T10:00:00+09:00"
+  },
+  {
+   "title": "トランプ大統領、キューバ攻撃を巡り議会と対決へ",
    "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-   "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
+   "summary": "次期下院議長、軍事力削減の動議提出を約束、米大統領の権限をめぐる衝突を引き起こす",
    "source": "Financial Times",
    "category": "海外金融",
-   "published": "2026-12-29T02:49:54+09:00",
-   "lang": "en"
+   "published": "2026-12-29T09:52:44+09:00",
+   "lang": "en",
+   "title_orig": "Trump set for showdown with Congress over Cuba strikes"
   },
   {
-   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
-   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-   "summary": "Giving annual cash gifts is a common part of retirement planning, but proceed with caution.",
+   "title": "AI、富などに関する会話のきっかけを作って、このホリデー シーズンを賢く過ごしましょう",
+   "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "summary": "気まずい沈黙が心配ですか? MarketWatch の最高の人と世間話をしましょう。",
    "source": "MarketWatch",
    "category": "海外金融",
-   "published": "2026-12-29T02:45:00+09:00",
-   "lang": "en"
+   "published": "2026-12-29T09:50:00+09:00",
+   "lang": "en",
+   "title_orig": "Sound smart this holiday season with these conversation starters around AI, wealth and more"
   },
   {
-   "title": "Putin admits Russian missile strayed into Finnish airspace",
-   "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-   "summary": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
+   "title": "初めて米を炊いた息子が､二十数年ぶりに昼の街へ出た日〜辻堂ゆめ『今日未明』第1話全公開（4） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/965616?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "新聞の片隅に埋もれる小さな事件。その陰には､表に出ない人々の苦悩や選択がある。父の病を機に､自立への第一歩を踏み出そうとする正之。久しぶりに昼の街へ向かう彼の一歩は､どんな未来を連れてくるのか。 家…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T09:30:00+09:00"
+  },
+  {
+   "title": "父が打ち明けた病､息子を襲った｢父のいない未来｣への恐怖〜辻堂ゆめ『今日未明』第1話全公開（3） | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/965615?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "新聞の小さな記事の陰に隠れた､家族の愛と葛藤の真実が紡がれる——。かつて引きこもりだった正之は､父の無償の愛に少しずつ癒やされ､心の充足を得る。しかし､突然明かされる父の病。頼れる存在がいなくなるか…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T09:30:00+09:00"
+  },
+  {
+   "title": "M&Aで手に入れるのは事業だけではない──買収先に潜む｢サイバーリスク｣がグループ全体を危険にさらす | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968060?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "企業のM&Aが活発化する中で､買収後に思わぬセキュリティリスクが浮上するケースが増加している。本社と子会社間のネットワーク接続がサイバー攻撃の｢穴｣となり､大きな損失や行政指導につながる実例も……。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T09:15:00+09:00"
+  },
+  {
+   "title": "1位｢小泉防衛相｣､訪日1300万円消費の中国富裕層も話題に､2026年読まれた《政治･経済･投資》の記事TOP20 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968391?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "2026年に多くの関心を集めた政治･経済･投資分野の記事ランキングを発表。年収や自治体動向､政局の行方､中国の実態まで､ビジネスパーソン必見の話題が並びました。人々が知りたかった\"今\"のトレンド､そ…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T09:00:00+09:00"
+  },
+  {
+   "title": "突然亡くなった父の最後の日…｢食べたいものリスト｣1位に記されていた\"意外なもの\"　漫画『キッチンに住みたい 3』 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968314?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "キッチンをのぞけば、その人の暮らしが見えてくる。 世界を旅する「モカ」の台所は、ときめきでいっぱい。代わり映えのしない毎日に悩む「唯」。土の魅力にとりつかれ、畑仕事に励む「羽美」。亡き父のレシピを受…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T09:00:00+09:00"
+  },
+  {
+   "title": "事故直後はピンピンしていたのに24時間以内に突然死…法医学者が警告する｢助手席の寝方｣に潜む恐怖 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968232?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "年末年始の長距離ドライブ､助手席でシートを倒して眠るのは本当に安全なのでしょうか。正しく締めているはずのシートベルトが､座り方ひとつで命を奪う凶器に変わる現実が法医学の現場で起きています。その意外な…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:50:00+09:00"
+  },
+  {
+   "title": "貸出約定平均金利（11月）",
+   "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
+   "summary": "",
+   "source": "日本銀行",
+   "category": "公的機関",
+   "published": "2026-12-29T08:50:00+09:00"
+  },
+  {
+   "title": "親友より《たまにしか会わない知人》が人生を変える？…人間関係の研究で判明｢チャンスを運んでくる人｣の意外な共通点 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/965313?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "帰省や同窓会で再会する\"久しぶりの人\"こそ､人生を変えるチャンスの源だとご存じですか？",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:45:00+09:00"
+  },
+  {
+   "title": "《5万円→7.2億円に》｢永遠に稼げない人｣がつい使っている\"ヤバすぎる言い訳\"あなたは大丈夫？ | キャリア・教育 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/944868?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "貯蓄･学歴･人脈ゼロから7.2億円を手にした著者が､｢新しい挑戦｣へと踏み出す思考法を伝授。あなたは今､何に縛られていますか？",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "title": "1社では割に合わない小口配送をどう運ぶ？　さとふる「フルーツセンター」の勝算",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news023.html",
+   "summary": "宅配便の取扱個数が51億個を超え、企業の9割超が運賃値上げを要請される「物流コスト爆発」時代。個人宅への小口配送が壁となり、D2C（直接販売）で採算が合わない企業は多い。ふるさと納税大手のさとふるは、長野に「フルーツセンター」を設けて約2万4000件の果物を完売させ、旭川のコメも地域1位に押し上げた。事業者ごとに膝を詰めて条件を組む「採算を考えた物流設計」の舞台裏に迫る。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:30:00+09:00"
+  },
+  {
+   "title": "キューバ大統領、ハバナで反米集会を主導",
+   "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+   "summary": "ドナルド・トランプのこの島国の無人機とミサイル計画に対する空爆は、急速な国際的な非難を引き起こした",
    "source": "Financial Times",
    "category": "海外金融",
-   "published": "2026-12-29T02:37:09+09:00",
-   "lang": "en"
+   "published": "2026-12-29T08:27:26+09:00",
+   "lang": "en",
+   "title_orig": "Cuba’s president leads anti-US rallies in Havana"
   },
   {
-   "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-   "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
-   "source": "CNBC",
-   "category": "海外金融",
-   "published": "2026-12-29T02:31:11+09:00",
-   "lang": "en"
+   "title": "受験直前の子どもが｢学校を休みたい｣と言ったら…『ドラゴン桜』でも描かれた\"直前期の意外な正解\" | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968300?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "受験直前､子どもが｢学校を休んで家で勉強したい｣と言い出したら､親はどう対応すべきか悩むものです。一見効率的に思える自主学習ですが､学校生活が受験勉強のリズムや精神的支えになっていることも多いのです…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:15:00+09:00"
   },
   {
-   "title": "Coinbase Loses Estimated $86 Million in Christmas Day Hack",
-   "link": "https://www.wsj.com/business/coinbase-loses-estimated-86-million-in-christmas-day-hack-ba64ce06?mod=rss_markets_main",
-   "summary": "Coinbase’s chief security officer said a bug allowed hackers to siphon corporate cash from the cryptocurrency exchange.",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-29T02:31:00+09:00",
-   "lang": "en"
+   "title": "犬型ロボットは「ペット」じゃない　川崎重工がめざす意外な役割",
+   "link": "https://www.asahi.com/articles/ASVDV4GNGVDVULFA02PM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-29T08:00:00+09:00"
   },
   {
-   "title": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
-   "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
-   "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-29T02:30:29+09:00",
-   "lang": "en"
+   "title": "北海道のごみ焼却施設の爆発火災　被害額100億円、過去最大規模か",
+   "link": "https://www.asahi.com/articles/ASVDX25ZRVDXUTIL00HM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-29T08:00:00+09:00"
   },
   {
-   "title": "Basic Materials Roundup: Market Talk",
+   "title": "独裁者にも反体制派にも正面から向き合った｢台北特派員｣…時代の狭間に埋もれた戦後日台関係の知られざる秘話 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968660?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "戦後台湾で38年続いた戒厳令と｢白色テロ｣の時代､理不尽な弾圧に苦しむ人々に寄り添い続けた日本人記者･若菜正義。国民党独裁と反体制派の間で葛藤しつつも､現地の声を届けた彼の足跡とは。迫真のドラマ､そ…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "title": "精神科医の中にもあった｢病気への偏見｣…《統合失調症の母》と自身の《うつ･摂食障害》を受け入れ､57歳で見つけた使命 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968516?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "精神科医･夏苅郁子さんは､統合失調症の母を持ち､自らも摂食障害とうつを経験しました。｢家族に精神疾患がいるから結婚できない｣と苦しんだ過去。なぜ彼女は病気や偏見を乗り越え､｢人はいつからでも変われる…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "title": "10年絶縁した《統合失調症の母》はペンを握って逝った…32歳で再会した娘が見つめた､病とともに誇り高く生きた母の道 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968502?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "統合失調症への理解不足から根強い偏見が残るなか､精神科医･夏苅郁子さんは､病を抱えた母との壮絶な人生を歩みました。絶縁と和解､そして自分の人生を守りながら支える道――母娘がたどった葛藤と再生の物語を…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "title": "出社回帰、賃上げ、AIと雇用の行方――2026年「働き方10大ニュース」まとめ",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news005.html",
+   "summary": "最低賃金1177円、男性育休取得率50％超え、出社回帰、AIの進化による雇用への影響――。2026年に起きた働き方を巡る変化を10大ニュースで振り返り、2027年に企業や働き手が注目すべきテーマを整理する。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+   "summary": "2024年に創業した日本発のAI企業が、半導体チップを大量に確保している。Tenstorrent製チップについては「世界で最も持っている」と説明するほどだ。なぜ、これだけ多くのチップを入手できたのか。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "title": "GMO謝罪会見、なぜここまで炎上？【危機管理のプロが徹底解説】",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news011.html",
+   "summary": "不正アクセス問題で開かれたGMOインターネットグループの緊急記者会見。3時間超に及ぶ長丁場のなか、熊谷正寿代表の「命の砂時計」発言や社員への叱責など会見運営での対応が批判を浴びた。だが、外野から失点を採点しても意味はない。なぜ被害者感情とズレた会見が許されたのか、なぜ誰もトップを止められなかったのか。強いリーダーを擁する企業が直面する「危機管理広報と組織防衛の死角」を、専門家の視点から解き明かす。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T08:00:00+09:00"
+  },
+  {
+   "title": "コミケに長蛇の列 45万人来場想定",
+   "link": "https://news.yahoo.co.jp/pickup/6607999?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-29T07:50:07+09:00"
+  },
+  {
+   "title": "【話題】企業不正・残業規制緩和・AI普及――注目ニュースから「2027年の働き方」を予想すると……",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news002.html",
+   "summary": "企業不正の相次ぐ発覚、労働時間規制の緩和に向けた動き、生成AIの職場への浸透ーー。2026年の働き方をめぐる3つの注目ニュースを振り返り、企業や働く人が直面する共通の課題と、2027年以降の職場のあり方を考える。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T07:29:00+09:00"
+  },
+  {
+   "title": "慕われる“雑談おじさん”を切り捨てた企業の末路　ギスギス職場を救う「見えない貢献」の正体",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news007.html",
+   "summary": "かつて日本の職場には、仕事をしているのかいないのか分からないけれど、なぜか周囲に慕われる「潤滑油」のような先輩や上司がいました。今、こうした人々の「目に見えない貢献」が、再び脚光を浴びています。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T07:00:00+09:00"
+  },
+  {
+   "title": "基本的な材料のまとめ: マーケットトーク",
    "link": "https://www.wsj.com/finance/commodities-futures/basic-materials-roundup-market-talk-dd293bd7?mod=rss_markets_main",
-   "summary": "Gain insight on precious metals, palm oil and more in the latest Market Talks covering basic materials.",
+   "summary": "基本的な材料をカバーする最新のマーケット トークで、貴金属やパーム油などに関する洞察を得ることができます。",
    "source": "WSJ マーケット",
    "category": "海外金融",
-   "published": "2026-12-29T02:28:00+09:00",
-   "lang": "en"
+   "published": "2026-12-29T06:52:00+09:00",
+   "lang": "en",
+   "title_orig": "Basic Materials Roundup: Market Talk"
   },
   {
-   "title": "In a Weird 2026, Gold Often Traded More Like a Stock Than a Safe Haven",
-   "link": "https://www.wsj.com/finance/commodities-futures/in-a-weird-2026-gold-often-traded-more-like-a-stock-than-a-safe-haven-34a7342f?mod=rss_markets_main",
-   "summary": "The precious metal usually fell with the S&P 500 since September.",
+   "title": "キューバストライキ後、米国株はわずかに下落",
+   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-decline-slightly-after-cuba-strike-2604b96a?mod=rss_markets_main",
+   "summary": "投資家は米国による一晩のキューバ攻撃がより大きな紛争に発展しないことを期待しており、米国株は小幅安で終了した。",
    "source": "WSJ マーケット",
    "category": "海外金融",
-   "published": "2026-12-29T02:23:00+09:00",
-   "lang": "en"
+   "published": "2026-12-29T06:39:00+09:00",
+   "lang": "en",
+   "title_orig": "U.S. Stocks Decline Slightly After Cuba Strike"
   },
   {
-   "title": "Cuba Strike, Chip Bill Send Nasdaq Lower",
-   "link": "https://www.wsj.com/finance/stocks/stock-futures-fall-after-trump-says-u-s-struck-cuba-22d7a905?mod=rss_markets_main",
-   "summary": "U.S. stocks fell after the U.S. launched a strike against Cuba to eliminate its drone and missile program.",
+   "title": "トランプ大統領のキューバ選挙活動はどのように展開されたのか",
+   "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+   "summary": "1月にアメリカ軍がベネズエラのマドゥロ大統領を占領して以来、アメリカ大統領は共産主義の島を視野に入れてきた",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-29T06:35:27+09:00",
+   "lang": "en",
+   "title_orig": "How Trump’s Cuba campaign unfolded"
+  },
+  {
+   "title": "米国の対キューバ攻撃中、米財務省の利回りは安定",
+   "link": "https://www.wsj.com/finance/jgbs-consolidate-amid-year-end-holiday-thinned-trade-a2044180?mod=rss_markets_main",
+   "summary": "キューバ軍事施設への攻撃を受けて投資家がリスクの高い取引を避けたため、国債利回りはほとんど変化しなかった。",
    "source": "WSJ マーケット",
    "category": "海外金融",
-   "published": "2026-12-29T02:21:00+09:00",
-   "lang": "en"
+   "published": "2026-12-29T06:14:00+09:00",
+   "lang": "en",
+   "title_orig": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba"
   },
   {
-   "title": "U.S. Natural Gas Futures Extend Weather-Driven Losses",
-   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
-   "summary": "U.S. natural gas futures fell further after weekend weather forecasts turn warmer going into January.",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-29T02:19:00+09:00",
-   "lang": "en"
+   "title": "ポイント禁止・手数料3％規制でも勝てるか？　さとふる副社長に聞く「脱・販促」の鉄則",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/29/news019.html",
+   "summary": "ポイント付与禁止に加え、仲介手数料の上限も2029年には3％へ引き下げられる方針が決まったふるさと納税市場。値引きやポイントという「販促の武器」を奪われたとき、企業はどこに経営資源を投じるべきか。大手・さとふるの青木大介副社長は、返礼品開発から傷みやすい果物の梱包・出荷、配送事故の改善まで担う戦略を明かす。経済圏のポイント競争から脱却し、選ばれ続ける差別化の鉄則に迫る。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-29T06:00:00+09:00"
   },
   {
-   "title": "Social Security’s new name for age 62 comes with a warning — a ‘minimum’ claim could now lock in a 45% cut for life",
-   "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-   "summary": "The new names are honest. The trust fund is not: the “standard” benefit is scheduled to pay 78% in late 2032.",
+   "title": "トランプ大統領はFRBをアメリカ最大の敵と呼んでいる。これがその理由、そして彼が利上げを止められない理由だ。",
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "summary": "ドナルド・トランプ大統領は、米国にとっての最大の危険は連邦準備制度理事会であると述べた。しかし、誰か聞いていますか？ウォール街は大統領の発言を無視している",
    "source": "MarketWatch",
    "category": "海外金融",
-   "published": "2026-12-29T02:06:00+09:00",
-   "lang": "en"
+   "published": "2026-12-29T05:59:00+09:00",
+   "lang": "en",
+   "title_orig": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes."
+  },
+  {
+   "title": "キューバの海運リスクで供給過剰懸念が高まる中、穏やかな天候見通しで天然ガス価格が下落",
+   "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "summary": "メキシコ湾岸のほぼすべてのエネルギー輸出は、世界市場に到達するためにキューバを通過する必要がある - 混乱があれば供給過剰を引き起こす可能性がある",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-29T05:55:00+09:00",
+   "lang": "en",
+   "title_orig": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears"
   },
   {
    "title": "休日の貿易減で原油下落も、中東情勢の緊張が下支えの可能性も",
@@ -175,9 +440,89 @@
    "summary": "年末の休暇で取引が薄れる中、原油は下落したが、中東の緊張が支援する可能性がある。",
    "source": "WSJ マーケット",
    "category": "海外金融",
-   "published": "2026-12-29T02:04:00+09:00",
+   "published": "2026-12-29T05:24:00+09:00",
    "lang": "en",
    "title_orig": "Oil Falls Amid Holiday-Thinned Trade, But May Be Supported by Mideast Tensions"
+  },
+  {
+   "title": "天候見通しが予想需要に見舞われ、米国の天然ガスが減少",
+   "link": "https://www.wsj.com/finance/commodities-futures/u-s-natural-gas-futures-fall-on-warmer-weather-forecasts-4a8aef25?mod=rss_markets_main",
+   "summary": "米国の天然ガス先物相場は、週末の天気予報でさらに暖かくなることを示したことに市場が反応し、１日としては２月以来の大幅な下落を記録した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-29T05:22:00+09:00",
+   "lang": "en",
+   "title_orig": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand"
+  },
+  {
+   "title": "「ダウの犬」は何年もS&P 500に遅れをとっています。この優良企業戦略はより効果的です。",
+   "link": "https://www.marketwatch.com/story/the-dogs-of-the-dow-have-lagged-the-s-p-500-for-years-this-blue-chip-strategy-does-better-61c5a65b?mod=mw_rss_topstories",
+   "summary": "配当株を選ぶときは、単に利回りだけではなく",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-29T04:31:00+09:00",
+   "lang": "en",
+   "title_orig": "The ‘Dogs of the Dow’ have lagged the S&P 500 for years. This blue-chip strategy does better."
+  },
+  {
+   "title": "メディケア・アドバンテージ、包帯からビタミン剤までドラッグストアの景品を削減 - 次は何をする？",
+   "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+   "summary": "応急処置や安全用品の補償額が最も減少し、次に眼鏡が続いた",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-29T04:15:00+09:00",
+   "lang": "en",
+   "title_orig": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins — what’s next?"
+  },
+  {
+   "title": "米国、キューバにストライキ後の交渉に「短い」期間を与える",
+   "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+   "summary": "大統領は要求を明らかにすることは拒否したが、ハバナが協議に応じない場合はさらなる軍事行動を命令すると述べた",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-29T03:48:58+09:00",
+   "lang": "en",
+   "title_orig": "US gives Cuba a ‘short’ window to negotiate after strikes"
+  },
+  {
+   "title": "チップだけではない - 中国への輸出に対する新たな規制が広範な AI 貿易に与える影響",
+   "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+   "summary": "AIチップの輸出を制限する法案に関するトランプ大統領のコメントが報復を引き起こす可能性があるため、光学製品株は下落し、レアアース株は上昇している。",
+   "source": "MarketWatch",
+   "category": "海外金融",
+   "published": "2026-12-29T03:13:00+09:00",
+   "lang": "en",
+   "title_orig": "It’s not just chips — how new controls on exports to China could hit the broader AI trade"
+  },
+  {
+   "title": "プーチン大統領、ロシアのミサイルがフィンランド領空に侵入したことを認める",
+   "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+   "summary": "12月23日、ウクライナに向けたとされる飛翔体がフィンランドとNATO領土の奥深くに進入",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-29T02:37:09+09:00",
+   "lang": "en",
+   "title_orig": "Putin admits Russian missile strayed into Finnish airspace"
+  },
+  {
+   "title": "AI への賭けからオイルショックまで: 6 つのチャートで見る激動の 2026 年",
+   "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+   "summary": "記録的な株価上昇、AI貿易の混乱、石油混乱、金融政策の反転により、投資家のリスク選好が試された年となった",
+   "source": "CNBC",
+   "category": "海外金融",
+   "published": "2026-12-29T02:31:11+09:00",
+   "lang": "en",
+   "title_orig": "From AI bets to oil shocks: Turbulent 2026 in six charts"
+  },
+  {
+   "title": "LIVのゴルフスター、ベンダーへの支払い増額のため1500万ドルの破産請求を帳消しへ",
+   "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+   "summary": "ブライソン・デシャンボーは、リーグ閉鎖で回復を拒否する数人の選手の一人になると予想されている",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-29T02:30:29+09:00",
+   "lang": "en",
+   "title_orig": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts"
   },
   {
    "title": "経営強化計画等の変更承認について公表しました。",
@@ -204,76 +549,14 @@
    "published": "2026-12-29T02:00:00+09:00"
   },
   {
-   "title": "The retirement cost families aren’t talking about",
-   "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
-   "summary": "The difference between healthcare and long-term care may not become clear until you’re living through it.",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-29T01:55:00+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-rises-after-trump-says-u-s-struck-cuba-3bcc9844?mod=rss_markets_main",
-   "summary": "Oil prices moved lower, giving up early gains that followed news of a U.S. strike on a Cuban military base that analysts expect could add some geopolitical risk premium to the market.",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-29T01:18:00+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "‘Should I retire to become a babysitting grandma?’ was our most popular retirement question this year",
-   "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-   "summary": "One woman’s daughter asked her to leave her job to take on a caregiving role for a future grandchild.",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-29T00:58:00+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "The Cuban drones that Trump claims threatened the US",
+   "title": "米国が脅威だと主張したキューバの無人機",
    "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
-   "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+   "summary": "ワシントンはハバナの計画は国家安全保障に脅威をもたらしたと述べているが、専門家らは部隊の能力には限界があったと示唆している",
    "source": "Financial Times",
    "category": "海外金融",
    "published": "2026-12-29T00:46:07+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Markets face two new threats as a wild year draws to a close",
-   "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-   "summary": "New export controls on chips and a U.S. strike against Cuba rattled investors on Monday.",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-29T00:39:00+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "This retirement tax move spiked 25% over the past year — but millions still risk missing the Dec. 31 deadline",
-   "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
-   "summary": "You’re not too late yet, but it’s time to get those RMDs done and make charitable donations",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-29T00:23:00+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-   "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-   "summary": "Go West? Maybe. Go to a military town? Think about it.",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-29T00:15:00+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Trump claims Cuba had ‘unbelievably sophisticated’ weapons",
-   "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
-   "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-29T00:07:20+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "The Cuban drones that the US claimed were a threat"
   },
   {
    "title": "たかた創業者 息子に経営託した訳",
@@ -284,24 +567,6 @@
    "published": "2026-12-29T00:05:33+09:00"
   },
   {
-   "title": "How Trump’s Cuba campaign unfolded",
-   "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-   "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-29T00:03:34+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-   "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-   "summary": "Goldman Sachs expects the Fed will squeeze in a rate cut by the end of 2027, but the bank is less cheery about the labor and housing markets.",
-   "source": "MarketWatch",
-   "category": "海外金融",
-   "published": "2026-12-29T00:01:00+09:00",
-   "lang": "en"
-  },
-  {
    "title": "トランプ大統領、FRBは米国の「最も危険な敵」だと発言、金利引き下げを要求",
    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
    "summary": "トランプ大統領「我が国の最大かつ最も危険な敵は中国でもロシアでも他の誰でもなく連邦準備理事会だ」",
@@ -310,23 +575,6 @@
    "published": "2026-12-28T23:33:25+09:00",
    "lang": "en",
    "title_orig": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates"
-  },
-  {
-   "title": "米軍がキューバを空爆､トランプ大統領は｢攻撃は完全に成功し､攻撃用兵器は全て排除､破壊された｣と声明 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968711?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "米国によるキューバ軍事施設への攻撃が発表され､国際社会に緊張が走っています。トランプ大統領は攻撃の正当性を訴える一方､キューバや各国からは強い非難の声も。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T22:52:00+09:00"
-  },
-  {
-   "title": "Trump’s Cuban fireworks are a gamble",
-   "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
-   "summary": "Will the leadership in Havana retaliate or dig in?",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-28T21:39:45+09:00",
-   "lang": "en"
   },
   {
    "title": "円下落 一時1ドル162円台後半に",
@@ -369,22 +617,6 @@
    "published": "2026-12-28T19:30:00+09:00"
   },
   {
-   "title": "【現物のみで300万円→26億円】コシダカHD（2157）が株価50倍／市場から撤退しない／AI株は買わない／多数決に乗ると負ける？／2倍株を7回当てれば億り人／勝つより「負けない」投資術（後編） | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968709?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "【前編はこちら】https://youtu.be/DQYsUX6MdVs元高校球児でフリーアナウンサーの上重聡がお送りする資産運用をテーマにした動画シリーズ。いつか「億り人」になれる日を目指して、資…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T19:00:00+09:00"
-  },
-  {
-   "title": "元手300万から株式投資で資産26億円 小型株特化/現物のみのバリュー投資の極意 兼業投資家・reformer21さん（前編）【上重聡の熱闘！投資園】 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968708?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "【出演者】◆reformer21甲信越地方在住の個人投資家。経理関連の仕事を続けながら、株式資産26億円を運用。18歳から投資を始め、元手は累計300万円程度。信用取引は使わず、現物投資のみ◆上…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T19:00:00+09:00"
-  },
-  {
    "title": "外国監査法人等の廃業等の届出について公表しました。",
    "link": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
    "summary": "",
@@ -401,44 +633,12 @@
    "published": "2026-12-28T18:16:22+09:00"
   },
   {
-   "title": "中国AI｢低コスト開発｣の限界が露呈…アメリカの｢蒸留｣封じと遠隔アクセス規制で相次ぐ開発遅延のリアル | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967607?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "米国の規制強化や大手AI企業の防御策によって､中国AI企業の｢低コスト開発｣モデルが大きな壁に直面しています。技術学習の主流であった｢蒸留｣への対抗策や計算資源規制により､開発や更新に遅れも。中国A…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T18:00:00+09:00"
-  },
-  {
-   "title": "ハウステンボス 2年ぶり値上げへ",
-   "link": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-28T17:03:01+09:00"
-  },
-  {
    "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
    "link": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
    "summary": "",
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-28T17:00:00+09:00"
-  },
-  {
-   "title": "高市政権の日本成長戦略には｢撤退戦略｣も必要だ……首相の｢やり抜く姿勢｣が｢退路を断つ｣につながる危険 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968428?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "政府が掲げる370兆円超の成長戦略投資。その裏には過去の産業政策の失敗や､｢サンクコストのわな｣といった落とし穴も潜んでいます。成果が見込めぬ事業への固執は避けられるのか。成功に不可欠である柔軟な見…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T16:00:00+09:00"
-  },
-  {
-   "title": "中国が台湾周辺での軍事演習を大々的にアピールしなかった…中国が見せたいものと見せたくないものの一端 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967021?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "台湾周辺で中国海軍が大規模演習を行ったようですが､主要空母を含む複数艦隊の展開をアピールしませんでした。中国が意図的に沈黙する背景には何があるのでしょうか。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T16:00:00+09:00"
   },
   {
    "title": "麻生コンクリ 福岡市が排除措置",
@@ -489,40 +689,6 @@
    "published": "2026-12-28T14:29:55+09:00"
   },
   {
-   "title": "中国、インフラ支出の散財にブレーキをかける",
-   "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-   "summary": "世界第2位の経済大国が成長のために輸出に大きく依存しているため、投資の減速が起きる",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-28T14:00:02+09:00",
-   "lang": "en",
-   "title_orig": "China puts brakes on infrastructure spending splurge"
-  },
-  {
-   "title": "ハーバードの交渉の専門家が教える､一流の交渉人になるための｢内省｣と｢アンラーン｣のコツとは何か | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968317?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "ハーバード･ネゴシエーション･プロジェクトのシニアフェローが指南する｢失敗に学ぶ交渉術｣。私たちが抱える交渉の弱点や思い込みをアンラーン（手放す）することで､一流の交渉人へと成長できる秘訣とは？自分…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T14:00:00+09:00"
-  },
-  {
-   "title": "景気減速下の中国で｢税収が急増｣する…富裕層の｢海外信託｣まで狙い撃ちする衝撃の徴税強化の背景 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/966409?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "中国では税収が急増する一方､企業や個人への徴税強化や税優遇措置の見直しが進んでいます。不動産市場の低迷や過当競争の是正､産業構造の転換も背景にある中､政府は財政の立て直しと経済活性化の両立を図れるの…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T14:00:00+09:00"
-  },
-  {
-   "title": "｢出征し帰らなかった人の話を聞くと…｣戦時歌謡を量産した作曲家･古関裕而が抱えた苦悩 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967050?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "日本の名作曲家･古関裕而は､戦時下で数多くの歌謡を生み出しました。時代の要請に応じて作られた曲の裏には､彼の葛藤や苦悩が隠されています。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T13:00:00+09:00"
-  },
-  {
    "title": "円安のリスクを警戒、利上げの継続求める声相次ぐ　日銀12月会合",
    "link": "https://www.asahi.com/articles/ASVDX12VCVDXULFA00KM.html?ref=rss",
    "summary": "",
@@ -531,59 +697,11 @@
    "published": "2026-12-28T12:34:07+09:00"
   },
   {
-   "title": "｢中国は今､要塞を築いている｣週刊東洋経済の論説委員長と編集部長が読み解く2027年の政治･経済大予測 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968607?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "2027年､世界経済と株式市場はどう動くのか――『会社四季報』や東洋経済オンラインが専門家を迎え､AIや自動車産業､中国の要塞化､そして米中関係の激変を徹底議論。変動が予測される未来に､私たちは何を…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T12:00:00+09:00"
-  },
-  {
-   "title": "〈イベントリポート〉編集長が解説！四季報新春号から読み解く2027年の株式相場大予測 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968600?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "2027年の経済･株式市場を大胆予測した東洋経済と会社四季報のスペシャルイベント。その核心には絶好調の企業業績とAI･半導体の成長､加えて注目テーマ｢推し活｣や食品減税が浮上します。株価はこの業績に…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T12:00:00+09:00"
-  },
-  {
-   "title": "あなたが｢世の中がわからなくなった｣と思う根本原因は､｢お金｣を手にすることを最上の徳としているからかもしれない　 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968205?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "｢お金｣を手に入れることが最上の価値となった現代社会。私たちは､なぜこれほどまでにお金に引き寄せられ､時に人生の基準を見失うのでしょうか。お金と人間社会の深い関係性を解き明かすことで､あなた自身の価…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T12:00:00+09:00"
-  },
-  {
-   "title": "中国はもう｢ルールの受け手｣ではない…深圳で実現した中ロ米首脳会談に見る習近平\"大国外交\"の到達点 | 政治・経済・投資 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/965684?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "中国の習近平主席が主宰した米露中首脳会談は､中国の｢大国外交｣の象徴的場面となりました。中国が国際ルール作りに積極的に関与する背景には､どのような国家戦略があるのでしょうか。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T12:00:00+09:00"
-  },
-  {
-   "title": "｢君に任せる｣と言いながら資料を書き直している…\"若手を育てられない\"と悩む管理職が知らない放任と信用の線引き | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967073?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "任せると言ったのに途中で口を出し､気づけば提案書の半分以上を自分で直す……。上司は品質を守るつもりでも､部下には｢自分の判断は認められない｣と伝わります。手を出さず､放っておくのとも違う任せ方とは―…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-28T11:30:00+09:00"
-  },
-  {
    "title": "東洋のデトロイトで日中シェア競争激化　輸入EV、タイも規制に転換",
    "link": "https://www.asahi.com/articles/ASVDV31XCVDVULFA019M.html?ref=rss",
    "summary": "",
    "source": "朝日新聞 経済",
    "category": "報道機関",
-   "published": "2026-12-28T11:00:00+09:00"
-  },
-  {
-   "title": "MITスローン･スクールで教えられている｢現場に立つ｣ことの大切さ。経営陣の意識を劇的に変える観察の力 | ビジネス | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968208?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "｢大きな問題｣を解こうとするリーダーほど足元の問題が見えなくなる――MITスローン･スクールの教授と元ハーレー･ダビッドソンの幹部が考案した｢ダイナミックワークデザイン｣が示す落とし穴とは。経営層が…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
    "published": "2026-12-28T11:00:00+09:00"
   },
   {
@@ -723,84 +841,12 @@
    "published": "2026-12-28T07:00:00+09:00"
   },
   {
-   "title": "AIでパナソニックを変えられるか　責任者「できないと淘汰される」",
-   "link": "https://www.asahi.com/articles/ASVDT0FRSVDTPLFA00GM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-28T06:00:00+09:00"
-  },
-  {
    "title": "休日出勤する社員は「熱意がある」？　上司が見落としがちな“残念”な勘違い",
    "link": "https://www.itmedia.co.jp/business/articles/2612/28/news011.html",
    "summary": "「平日に代休を取れば問題ない」――そう言われて休日出勤を頼まれたとき、拭いきれない違和感の正体は何か。社員の熱意で乗り切ろうとする組織が抱える3つのリスクと、先進企業にみる「熱意の引き出し方」をひもとく。",
    "source": "ITmedia ビジネス",
    "category": "経済専門メディア",
    "published": "2026-12-28T05:30:00+09:00"
-  },
-  {
-   "title": "暮らしの中の「経済」を1分間の動画に　小中高生のコンテスト",
-   "link": "https://www.asahi.com/articles/ASVDQ3GHMVDQULZU001M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-27T14:00:00+09:00"
-  },
-  {
-   "title": "3億円の父の遺産わけた兄妹　節税で豪邸もらった妹の「損した気分」",
-   "link": "https://www.asahi.com/articles/ASVDK1VD2VDKULLI00JM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-27T11:00:00+09:00"
-  },
-  {
-   "title": "若者支持の50年住宅ローンは合理的？　膨らむ総返済額に金融庁注視",
-   "link": "https://www.asahi.com/articles/ASVDR1P2TVDRULFA014M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-27T08:00:00+09:00"
-  },
-  {
-   "title": "今から分かる「キオクシア」　旧東芝メモリの半導体大手、なぜ話題？　“爆益”の理由は？　【取材記事まとめ】",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
-   "summary": "2026年に注目を集めた企業「キオクシア」。東芝の半導体メモリ事業を祖業とし、AI需要をつかんで急成長を遂げた。同社はなぜ、AIブームの主役に躍り出ることができたのか。2026年に掲載した記事をまとめて紹介する。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-27T08:00:00+09:00"
-  },
-  {
-   "title": "富士通社長「フィジカルAIこそ日本の勝ち筋」　NVIDIAと挑む“脳”の開発",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
-   "summary": "世界で約11万人を抱える巨大企業・富士通。「フィジカルAI」の最前線に立ち、変革の山を「まだ5合目」と語る時田隆仁社長に、AI時代の日本の勝ち方と、次なる成長戦略を聞いた。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-27T08:00:00+09:00"
-  },
-  {
-   "title": "日立・阿部副社長に聞くフィジカルAIの展望　20兆円市場と「暗黙知の継承」",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
-   "summary": "米NVIDIAのジェンスン・フアンCEOも「稀有（けう）な存在」と認めた日立独自の強みとは何か。IT×OT×プロダクトを持つ日立だからこそ描ける「現場の変革」とは？　阿部淳副社長にインタビューした。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-27T08:00:00+09:00"
-  },
-  {
-   "title": "イオン系不調、なぜ？　15兆円市場を巡る「スーパー戦国時代」――南から来たトライアル、北を攻めるライフも参戦",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/27/news003.html",
-   "summary": "イオンの首都圏スーパー連合体「USMH」が中間決算で赤字を計上した。「イオン系大手の苦戦」として話題になったが、今後食品小売はどうなるのか？",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-27T07:00:00+09:00"
-  },
-  {
-   "title": "「体調不良でも出社」「見積もりはExcelと紙」　中小企業が膨れ上がった残業を「年194時間」削減できたワケ",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/26/news002.html",
-   "summary": "OA機器などの販売、保守サポートを手掛ける中小企業の雄大では、ゼロから抜本的に業務プロセスを作り直すBPRに取り組み、年間残業「41.7％減」を達成。業界ならではの複雑な料金体系が最大の壁だったが、どのように課題を解決したのか。",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-26T08:00:00+09:00"
   }
  ]
 }
