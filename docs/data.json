@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T11:54:07.968588+09:00",
+ "generated_at": "2026-12-30T19:01:04.227016+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -61,24 +61,282 @@
  "errors": [],
  "items": [
   {
+   "title": "外国為替平衡操作の実施状況(令和8年11月27日～令和8年12月28日)",
+   "link": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261230.html",
+   "summary": "",
+   "source": "財務省",
+   "category": "公的機関",
+   "published": "2026-12-30T19:00:00+09:00"
+  },
+  {
+   "title": "グッチの社内会議流出 反発広がる",
+   "link": "https://news.yahoo.co.jp/pickup/6608208?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-30T18:54:41+09:00"
+  },
+  {
+   "title": "円が前の介入ゾーンに近づく",
+   "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
+   "summary": "サクソ・マーケッツによると、円は下落し、以前に日米共同為替介入を発動した水準に近づいた。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T18:40:00+09:00",
+   "lang": "en",
+   "title_orig": "Yen Nears Previous Intervention Zone"
+  },
+  {
+   "title": "Russia hits Ukraine’s power and water supply hours before two-day ceasefire",
+   "link": "https://www.ft.com/content/dbae4c55-6e23-4605-9f81-a8155e555f5e",
+   "summary": "Missile barrage plunges parts of country into darkness and traps hundreds of miners underground",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T18:39:41+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "Stock Futures Steady as Investors Look to Fed Minutes",
+   "link": "https://www.wsj.com/finance/stocks/stock-futures-steady-as-investors-look-to-fed-minutes-1e53561c?mod=rss_markets_main",
+   "summary": "U.S. stock futures were little moved and longer-dated Treasury yields rose ahead of the publication of minutes from the Fed’s December policy meeting later Wednesday.",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T18:36:00+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "SK Hynix to Buy About $7 Billion of Equipment From ASML",
+   "link": "https://www.wsj.com/business/deals/sk-hynix-to-buy-about-7-billion-of-equipment-from-asml-ce538762?mod=rss_markets_main",
+   "summary": "SK Hynix said it plans to purchase nearly $7 billion of equipment from ASML Holding to support its memory-chip production.",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T18:31:00+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "高級品の顧客は「何らかの病気に違いない」とケリングの責任者がグッチのイベントで発言",
+   "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+   "summary": "ルカ・デ・メオ氏の発言は、富裕層の買い物客を取り戻すために奮闘する同社への圧力を高める可能性がある",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T18:21:58+09:00",
+   "lang": "en",
+   "title_orig": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event"
+  },
+  {
+   "title": "住宅ローン10年固定 3行金利下げ",
+   "link": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-30T18:21:30+09:00"
+  },
+  {
+   "title": "大手5行、住宅ローン変動金利据え置き　一部は4月に大幅引き上げも",
+   "link": "https://www.asahi.com/articles/ASVDZ2TC0VDZULFA007M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-30T18:14:15+09:00"
+  },
+  {
+   "title": "ゴールドミュート;市場は米国のキューバ攻撃にも動じないようだ",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
+   "summary": "ゴールドは安定していました。米国が銅に対する攻撃を実行したというニュースにもかかわらず、黄色の金属は安全な避難所への大きな流れを引き付けることができないようだ",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T18:10:00+09:00",
+   "lang": "en",
+   "title_orig": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba"
+  },
+  {
+   "title": "東北新幹線 全線で運転を再開",
+   "link": "https://news.yahoo.co.jp/pickup/6608198?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-30T17:56:20+09:00"
+  },
+  {
+   "title": "日経平均株価はチップ株に引っ張られ0.2％下落",
+   "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
+   "summary": "半導体関連株の下落が自動車株の上昇を相殺し、日経平均株価は序盤の取引で０．２％下落した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T17:37:00+09:00",
+   "lang": "en",
+   "title_orig": "Nikkei Falls 0.2%, Dragged by Chip Stocks"
+  },
+  {
+   "title": "【まとめてわかる】麻生コンクリート工業の不正、広がり・安全性は",
+   "link": "https://www.asahi.com/articles/ASVDL0D9HVDLTIPE001M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-30T16:56:38+09:00"
+  },
+  {
+   "title": "年末終値6万1060円 年1万円超上昇",
+   "link": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-30T16:03:50+09:00"
+  },
+  {
+   "title": "「地震前の風景、戻ってきた」　被災から立ち上がる能登の中小企業",
+   "link": "https://www.asahi.com/articles/ASVDT33LNVDTPLFA00KM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-30T16:00:00+09:00"
+  },
+  {
+   "title": "来年の株式相場は?　ひつじ年は「辛抱の年」AIブーム減速懸念も",
+   "link": "https://www.asahi.com/articles/ASVDZ21MGVDZULFA01QM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-30T15:39:00+09:00"
+  },
+  {
+   "title": "日経平均、年内最終日は6万1060円　年間1万円超上昇で過去最大",
+   "link": "https://www.asahi.com/articles/ASVDZ1PCRVDZULFA01LM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-30T15:37:24+09:00"
+  },
+  {
+   "title": "秋葉原のミルクスタンド 休業へ",
+   "link": "https://news.yahoo.co.jp/pickup/6608172?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2026-12-30T15:17:09+09:00"
+  },
+  {
    "title": "アジア株はFRB議事録を前に薄商いの中まちまち",
    "link": "https://www.wsj.com/finance/stocks/asian-stocks-mixed-amid-light-trading-ahead-of-fed-minutes-9a8e16c3?mod=rss_markets_main",
    "summary": "投資家が連邦準備理事会（FRB）の最新の議事録を待って政策に関するヒントを待っていたため、アジア株は水曜早朝、休日の薄商いの中まちまちとなった。",
    "source": "WSJ マーケット",
    "category": "海外金融",
-   "published": "2026-12-30T11:12:00+09:00",
+   "published": "2026-12-30T15:09:00+09:00",
    "lang": "en",
    "title_orig": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes"
   },
   {
-   "title": "トランプ大統領、米国はキューバと「非常に良好な交渉」を行っていると発言",
-   "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
-   "summary": "大統領、空爆に対する世界的な批判に反抗の姿勢を示すために中南米の同盟国を結集",
+   "title": "北朝鮮の暗号資産窃取、過去最高額に　「外貨調達の核心的手段」―韓国情報機関",
+   "link": "https://www.jiji.com/jc/article?k=2026123000559&g=int&m=rss",
+   "summary": "",
+   "source": "時事通信",
+   "category": "報道機関",
+   "published": "2026-12-30T14:19:00+09:00"
+  },
+  {
+   "title": "What drives Cuba’s economy?",
+   "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
+   "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
    "source": "Financial Times",
    "category": "海外金融",
-   "published": "2026-12-30T11:07:42+09:00",
+   "published": "2026-12-30T14:00:24+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "Rubio and the political perils of Trump’s Cuba offensive",
+   "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
+   "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T14:00:23+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "Biggest hedge funds thrive in banner fundraising year for sector",
+   "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+   "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T14:00:13+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+   "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+   "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T14:00:13+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "Data centres are the Mundaneums of the modern age",
+   "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
+   "summary": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T14:00:04+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "Europe struggles to secure place at talks on Russia-Ukraine war",
+   "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
+   "summary": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2026-12-30T14:00:04+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "供給回復が外交の行き詰まりを補う中、石油は減少",
+   "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
+   "summary": "トレーダーらは米国による直接交渉の提案をイラン政府が拒否したことを無視し、アジアでは原油価格が下落した。",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T12:56:00+09:00",
    "lang": "en",
-   "title_orig": "Trump says US in ‘extremely good talks’ with Cuba"
+   "title_orig": "Oil Declines as Supply Recovery Offsets Diplomacy Stall"
+  },
+  {
+   "title": "仕事か私生活か、あいまいさ解消できる？「休み方改革」ルール強化へ",
+   "link": "https://www.asahi.com/articles/ASVDZ04M8VDZULFA01TM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2026-12-30T12:30:00+09:00"
+  },
+  {
+   "title": "【2027年の日本株】武者氏が断言！AIバブル“崩壊論”は「ウソ」／キオクシアは「高値を早晩超えていく」／激変する世界秩序「米中ロ会談」の意味／高市政権の積極財政「財源批判」は的外れ？ | ビジネス | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968746?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "2026年の株式市場は日経平均が一時7万2000円台まで急騰したかと思えば、年末にかけては大きく調整。まさに激動の1年だった。直近では「AIバブルの崩壊」「米国覇権の揺らぎ」「高市政権の経済改革への…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-30T12:00:00+09:00"
+  },
+  {
+   "title": "｢失敗したらどうしよう｣とためらう人に教えたい…あなたが｢失敗｣と呼ぶ出来事を､科学者はいったい何と呼ぶのかを | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967048?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "｢失敗したらどうするのか？｣そんな問いに悩むあなたへ。実は失敗と呼ぶか､実験と呼ぶかで人生は大きく変わります。情報に価値が生まれるのは､自ら動き､経験を積んだ時だけ。あなたの一歩が､他の誰とも違う経…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2026-12-30T12:00:00+09:00"
+  },
+  {
+   "title": "This Analyst Nailed the Iran War’s Impact on Oil. Here’s What She Thinks Is Next.",
+   "link": "https://www.wsj.com/business/energy-oil/this-analyst-nailed-the-iran-wars-impact-on-oil-heres-what-she-thinks-is-next-2b162c8f?mod=rss_markets_main",
+   "summary": "Crude has kept moving through the Strait of Hormuz—and surpluses are projected next year.",
+   "source": "WSJ マーケット",
+   "category": "海外金融",
+   "published": "2026-12-30T12:00:00+09:00",
+   "lang": "en"
+  },
+  {
+   "title": "創業以来「寄付額の前年割れゼロ」　さとふる流「物価高でも売れる」返礼品開発の極意",
+   "link": "https://www.itmedia.co.jp/business/articles/2612/30/news013.html",
+   "summary": "物価高で実質消費が落ち込み、2027年4月には飲食料品の消費税率1％への引き下げも控える中、企業には「安さ以外で選ばれる商品開発」が求められている。2014年の創業以来、寄付額の前年割れゼロを続ける「さとふる」は、人気1位の「厚切り塩だれ牛タン」を生んだ専門部署「お礼品開発グループ」を設置した。「特定の取引先を担当しない」からこそ貫ける寄付者目線の開発と、受発注・物流まで一体で担う組織連携の極意に",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2026-12-30T11:30:00+09:00"
   },
   {
    "title": "完璧を求め、忖度し、思考停止　日本人を「真面目縛り」から解く方法",
@@ -113,26 +371,6 @@
    "published": "2026-12-30T11:00:00+09:00"
   },
   {
-   "title": "「真実の機械」の内部 — カルシが教えてくれないこと",
-   "link": "https://www.wsj.com/finance/inside-the-truth-machine-what-kalshi-doesnt-tell-you-65d5ec67?mod=rss_markets_main",
-   "summary": "このスタートアップが急成長するにつれ、鋭い賭け者を避けるためのツールをマーケットメーカーに密かに手渡し、ウォール街の顧客の定義を拡大した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T11:00:00+09:00",
-   "lang": "en",
-   "title_orig": "Inside the ‘Truth Machine’— What Kalshi Doesn’t Tell You"
-  },
-  {
-   "title": "供給回復が外交の行き詰まりを補う中、石油は減少",
-   "link": "https://www.wsj.com/finance/commodities-futures/oil-declines-as-supply-recovery-offsets-diplomacy-stall-2b6c9c42?mod=rss_markets_main",
-   "summary": "トレーダーらは米国による直接交渉の提案をイラン政府が拒否したことを無視し、アジアでは原油価格が下落した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T10:56:00+09:00",
-   "lang": "en",
-   "title_orig": "Oil Declines as Supply Recovery Offsets Diplomacy Stall"
-  },
-  {
    "title": "私の亡き弟は財産の70％をお気に入りの慈善団体に残しました。これを元に戻すにはどうすればよいですか?",
    "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
    "summary": "「私の兄弟は二人とも、生涯を通じて精神疾患と闘ってきました。」",
@@ -141,26 +379,6 @@
    "published": "2026-12-30T10:45:00+09:00",
    "lang": "en",
    "title_orig": "My late brother left 70% of his estate to his favorite charities. How can I undo this?"
-  },
-  {
-   "title": "円が前の介入ゾーンに近づく",
-   "link": "https://www.wsj.com/finance/currencies/bearish-bets-add-to-pressure-on-euro-195afec0?mod=rss_markets_main",
-   "summary": "サクソ・マーケッツによると、円は下落し、以前に日米共同為替介入を発動した水準に近づいた。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T10:43:00+09:00",
-   "lang": "en",
-   "title_orig": "Yen Nears Previous Intervention Zone"
-  },
-  {
-   "title": "日本の株式市場は過去10年以上で最悪の上場年となる",
-   "link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
-   "summary": "東京証券取引所の上位銘柄に上場した企業はなく、全体の合計額は2013年以来最低となった",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T10:36:40+09:00",
-   "lang": "en",
-   "title_orig": "Japanese stock market suffers worst year for listings in over a decade"
   },
   {
    "title": "ダウとS&P 500は2025年4月以来初の「デスクロス」を経験",
@@ -187,26 +405,6 @@
    "source": "Yahoo!経済トピックス",
    "category": "編集部厳選",
    "published": "2026-12-30T10:28:05+09:00"
-  },
-  {
-   "title": "ゴールドミュート;市場は米国のキューバ攻撃にも動じないようだ",
-   "link": "https://www.wsj.com/finance/commodities-futures/gold-muted-market-appears-unmoved-by-u-s-strike-on-cuba-de7d2ee0?mod=rss_markets_main",
-   "summary": "ゴールドは安定していました。米国が銅に対する攻撃を実行したというニュースにもかかわらず、黄色の金属は安全な避難所への大きな流れを引き付けることができないようだ",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T10:11:00+09:00",
-   "lang": "en",
-   "title_orig": "Gold Muted; Market Appears Unmoved by U.S. Strike on Cuba"
-  },
-  {
-   "title": "日経平均株価はチップ株に引っ張られ0.2％下落",
-   "link": "https://www.wsj.com/finance/stocks/nikkei-falls-0-2-dragged-by-chip-stocks-49aff768?mod=rss_markets_main",
-   "summary": "半導体関連株の下落が自動車株の上昇を相殺し、日経平均株価は序盤の取引で０．２％下落した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T10:07:00+09:00",
-   "lang": "en",
-   "title_orig": "Nikkei Falls 0.2%, Dragged by Chip Stocks"
   },
   {
    "title": "無趣味な50代が休日を持て余す本当の原因…｢フィギュア大人買い｣や｢昆虫採集｣で人生を謳歌できる納得すぎるワケ（再配信） | ライフ | 東洋経済オンライン",
@@ -375,50 +573,6 @@
    "published": "2026-12-30T08:00:00+09:00"
   },
   {
-   "title": "トランプ大統領とつながりのある投資家とカナダの鉱山労働者がキューバでの操業再開を目指す",
-   "link": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1",
-   "summary": "シェリット・インターナショナルの暫定最高経営責任者は、グループが「できるだけ早く」米国財務省からの承認を目指していると述べた",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T07:53:18+09:00",
-   "lang": "en",
-   "title_orig": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba"
-  },
-  {
-   "title": "「カラオケ＋α」業界で進む変化",
-   "link": "https://news.yahoo.co.jp/pickup/6608115?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-30T07:50:07+09:00"
-  },
-  {
-   "title": "WSJドル指数は0.19%上昇して100.78",
-   "link": "https://www.wsj.com/finance/currencies/asian-currencies-consolidate-as-traders-assess-u-s-strike-on-cuba-0079af17?mod=rss_markets_main",
-   "summary": "ＷＳＪドル指数は０．２％上昇し、２営業日連続で上昇した。",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T07:46:00+09:00",
-   "lang": "en",
-   "title_orig": "WSJ Dollar Index Rises 0.19% to 100.78"
-  },
-  {
-   "title": "朝ドラ《ブラッサム》宇野千代がそそのかした？萩原朔太郎夫婦の｢離婚劇｣ 親友まで小説で暴露した衝撃 | キャリア・教育 | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967910?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "朝ドラ｢ブラッサム｣では葉野珠と西尾一路が住む馬込に､次々と文士たちがやってきます。その1人である､詩人･萩原朔太郎のあるエピソードを紹介します。",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-30T07:45:00+09:00"
-  },
-  {
-   "title": "親の介護｢やってはいけない｣5つの親孝行､介護離職者の6割が使った制度の落とし穴　｢子が介護費負担｣｢平等に分担｣の思い込み | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967971?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "｢親の介護は家族がすべて担うもの｣――そんな常識が変わりつつあります。親孝行のつもりが､共倒れにつながるケースも。きょうだいで平等に分担や費用負担は本当に必要なのか？　4000件超の相談経験から導く…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2026-12-30T07:30:00+09:00"
-  },
-  {
    "title": "「電動キックボードで通勤したい」と社員に言われたら？　会社は禁止できるのか",
    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news002.html",
    "summary": "安全性や置き場所の懸念から、電動キックボードでの通勤を禁止したいと考える企業もあるかもしれない。そもそも、会社は電動キックボードでの通勤を禁止できるのか。違反した社員にはどう対応したらいいのか。社労士に聞いた。",
@@ -433,15 +587,6 @@
    "source": "ITmedia ビジネス",
    "category": "経済専門メディア",
    "published": "2026-12-30T07:00:00+09:00"
-  },
-  {
-   "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
-   "link": "https://www.wsj.com/finance/stocks/u-s-stocks-fall-amid-higher-treasury-yields-light-trading-5c830d1b?mod=rss_markets_main",
-   "summary": "U.S. stocks declined as Treasury yields rose and trading remained light in the final week of the year.",
-   "source": "WSJ マーケット",
-   "category": "海外金融",
-   "published": "2026-12-30T06:35:00+09:00",
-   "lang": "en"
   },
   {
    "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
@@ -462,26 +607,6 @@
    "title_orig": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way"
   },
   {
-   "title": "高級品の顧客は「何らかの病気に違いない」とケリングの責任者がグッチのイベントで発言",
-   "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-   "summary": "ルカ・デ・メオ氏の発言は、富裕層の買い物客を取り戻すために奮闘する同社への圧力を高める可能性がある",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T04:28:17+09:00",
-   "lang": "en",
-   "title_orig": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event"
-  },
-  {
-   "title": "FBI、Googleの最先端AIモデルの盗難を捜査",
-   "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-   "summary": "ハッカーは、サイバーセキュリティ、コーディング、科学的推論の高度な機能を備えた Gemini 4 Carbon モデルからコードを盗みました。",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T04:11:29+09:00",
-   "lang": "en",
-   "title_orig": "FBI investigates theft of Google’s state of the art AI model"
-  },
-  {
    "title": "ネットゼロ経済？ 2026 年末には GDP が成長を示さない可能性がありますが、だまされてはいけません。",
    "link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
    "summary": "米国経済はここ 3 年間で最も高い成長ペースを奪われた後、2026 年の衰退期に大きな失速を迎えることになる可能性がある。",
@@ -492,26 +617,6 @@
    "title_orig": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled."
   },
   {
-   "title": "米国の攻撃でキューバが反体制派弾圧を促す",
-   "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
-   "summary": "共産主義政権が強さを誇示する中、著名な人権擁護活動家が拘束され、警察がパトロールを展開",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T03:23:10+09:00",
-   "lang": "en",
-   "title_orig": "US attack prompts Cuban clampdown on dissidents"
-  },
-  {
-   "title": "AIの安全性に関する民主党の初の大規模公聴会でハイテクCEOらが証言へ",
-   "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
-   "summary": "イーロン・マスク氏、マーク・ザッカーバーグ氏、OpenAI、Anthropic、Googleのリーダーらが2月9日の新議会に出席予定",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T03:15:47+09:00",
-   "lang": "en",
-   "title_orig": "Tech CEOs to testify in Democrats’ first big hearing on AI safety"
-  },
-  {
    "title": "もし今年も「サンタクロースラリー」がなかったらどうなるでしょうか？投資家が 2027 年についてパニックに陥る必要がない理由。",
    "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
    "summary": "クリスマスから新年にかけての株式市場の下落は死の接吻ではない",
@@ -520,16 +625,6 @@
    "published": "2026-12-30T03:05:00+09:00",
    "lang": "en",
    "title_orig": "What if there’s no ‘Santa Claus rally’ again this year? Why investors shouldn’t panic about 2027."
-  },
-  {
-   "title": "民主党がトランプ大統領のキューバ選挙活動を迅速に中止するための選択肢は限られている",
-   "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
-   "summary": "アナリストらによると、次期政党には3月中旬の予算決戦までストライキを止める確実な方法はないという",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2026-12-30T03:00:09+09:00",
-   "lang": "en",
-   "title_orig": "Democrats have limited options to quickly halt Trump’s Cuba campaign"
   },
   {
    "title": "2026 年は予測市場にとって極めて重要な年でした。 2027 年に何が待っているのか",
@@ -550,44 +645,12 @@
    "published": "2026-12-29T22:00:10+09:00"
   },
   {
-   "title": "不正生コン マンション40件で使用",
-   "link": "https://news.yahoo.co.jp/pickup/6608089?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-29T21:07:09+09:00"
-  },
-  {
-   "title": "ヨーカ堂 中国法人株式9割を譲渡",
-   "link": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-29T20:40:44+09:00"
-  },
-  {
-   "title": "みずほ銀 ネットバンク年明け休止",
-   "link": "https://news.yahoo.co.jp/pickup/6608077?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-29T19:41:03+09:00"
-  },
-  {
    "title": "麻生コンクリートの不正生コン　マンション40件で法規制部位に使用",
    "link": "https://www.asahi.com/articles/ASVDY335VVDYTIPE009M.html?ref=rss",
    "summary": "",
    "source": "朝日新聞 経済",
    "category": "報道機関",
    "published": "2026-12-29T19:15:00+09:00"
-  },
-  {
-   "title": "なぜ円安は続く 日本経済の現状",
-   "link": "https://news.yahoo.co.jp/pickup/6608074?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2026-12-29T18:52:35+09:00"
   },
   {
    "title": "みずほ、三が日はネットバンキング休止　サイバー攻撃への予防的措置",
@@ -622,14 +685,6 @@
    "published": "2026-12-29T10:00:00+09:00"
   },
   {
-   "title": "年明けに値上げの波「減税効果なくなる」消費者もスーパーも募る不安",
-   "link": "https://www.asahi.com/articles/ASVDX3H7QVDXULFA003M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-29T10:00:00+09:00"
-  },
-  {
    "title": "貸出約定平均金利（11月）",
    "link": "http://www.boj.or.jp/statistics/dl/loan/yaku/yaku2611.pdf",
    "summary": "",
@@ -644,22 +699,6 @@
    "source": "ITmedia ビジネス",
    "category": "経済専門メディア",
    "published": "2026-12-29T08:30:00+09:00"
-  },
-  {
-   "title": "犬型ロボットは「ペット」じゃない　川崎重工がめざす意外な役割",
-   "link": "https://www.asahi.com/articles/ASVDV4GNGVDVULFA02PM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-29T08:00:00+09:00"
-  },
-  {
-   "title": "北海道のごみ焼却施設の爆発火災　被害額100億円、過去最大規模か",
-   "link": "https://www.asahi.com/articles/ASVDX25ZRVDXUTIL00HM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-29T08:00:00+09:00"
   },
   {
    "title": "出社回帰、賃上げ、AIと雇用の行方――2026年「働き方10大ニュース」まとめ",
@@ -754,14 +793,6 @@
    "published": "2026-12-28T20:00:00+09:00"
   },
   {
-   "title": "麻生コンクリートを工事発注や物品購入から1年間排除　福岡市が決定",
-   "link": "https://www.asahi.com/articles/ASVDX346CVDXTIPE00KM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-28T19:30:00+09:00"
-  },
-  {
    "title": "外国監査法人等の廃業等の届出について公表しました。",
    "link": "https://www.fsa.go.jp/news/r8/sonota/20261228/20261228.html",
    "summary": "",
@@ -770,28 +801,12 @@
    "published": "2026-12-28T19:00:00+09:00"
   },
   {
-   "title": "円安、一時162円台後半に　米追加利上げ観測とキューバ攻撃で",
-   "link": "https://www.asahi.com/articles/ASVDX2DFRVDXULFA017M.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-28T18:16:22+09:00"
-  },
-  {
    "title": "財務省ウェブサイトにおけるプライバシーポリシーを改定しました。",
    "link": "https://www.mof.go.jp/about_mof/privacy_policy/index.html",
    "summary": "",
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-28T17:00:00+09:00"
-  },
-  {
-   "title": "イオンのネットスーパーで注文できず　不正アクセスで障害、復旧未定",
-   "link": "https://www.asahi.com/articles/ASVDX23Q8VDXULFA00ZM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-28T15:45:18+09:00"
   },
   {
    "title": "交付税及び譲与税配付金特別会計の借入金の入札予定（令和8年12月28日公表）",
