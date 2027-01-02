@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:44:27.260446+09:00",
+ "generated_at": "2027-01-02T17:30:56.632397+09:00",
  "sources": [
   {
    "name": "NHK 経済",
@@ -58,16 +58,153 @@
    "category": "海外金融"
   }
  ],
- "errors": [],
+ "errors": [
+  "ロイター: HTTP Error 429: Too Many Requests"
+ ],
  "items": [
   {
-   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+   "title": "米国で半導体輸出規制強化法が成立　日本にも影響か　中国は報復示唆",
+   "link": "https://www.asahi.com/articles/ASW1225KNW12UHBI00WM.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2027-01-02T17:05:27+09:00"
+  },
+  {
+   "title": "JR東「駅そば」3ブランド統合へ",
+   "link": "https://news.yahoo.co.jp/pickup/6608567?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2027-01-02T16:05:37+09:00"
+  },
+  {
+   "title": "トランプ大統領、百戦錬磨のイランに賭ける",
+   "link": "https://www.ft.com/content/01183fa8-c6a2-4106-98cb-d3b879bd9219?syn-25a6b1a6=1",
+   "summary": "故最高指導者の殺害以来、政権はより独断的かつ軍国主義的になった",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T15:19:12+09:00",
+   "lang": "en",
+   "title_orig": "Trump gambles against battle-hardened Iran"
+  },
+  {
+   "title": "【決算書の読み方・B/S編】しまむら、JR東、MUFG、任天堂の「貸借対照表」を比較してみると……",
+   "link": "https://www.itmedia.co.jp/business/articles/2701/02/news004.html",
+   "summary": "決算を見れば、企業の業績や経営状態を読み解ける。しかし、その基礎知識を学ぶ時間がない――そんなビジネスパーソンのために、財務三表を解説する。今回は「貸借対照表」（B/S）を解説する。",
+   "source": "ITmedia ビジネス",
+   "category": "経済専門メディア",
+   "published": "2027-01-02T15:00:00+09:00"
+  },
+  {
+   "title": "JAL 羽田の手荷物預けで不具合",
+   "link": "https://news.yahoo.co.jp/pickup/6608558?source=rss",
+   "summary": "",
+   "source": "Yahoo!経済トピックス",
+   "category": "編集部厳選",
+   "published": "2027-01-02T14:54:01+09:00"
+  },
+  {
+   "title": "西武池袋で初売り　物価高で食品福袋1万個「縁起物、財布ひも緩む」",
+   "link": "https://www.asahi.com/articles/ASW121H38W12ULFA005M.html?ref=rss",
+   "summary": "",
+   "source": "朝日新聞 経済",
+   "category": "報道機関",
+   "published": "2027-01-02T14:48:00+09:00"
+  },
+  {
+   "title": "トランプ大統領の120億ドルの重要鉱物計画、輸入取引の獲得に苦戦",
+   "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+   "summary": "戦略的供給に対する懸念にもかかわらず、Project Vault は金属市場への影響は限定的",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T14:00:21+09:00",
+   "lang": "en",
+   "title_orig": "Trump’s $12bn critical minerals scheme struggles to land import deals"
+  },
+  {
+   "title": "ペンギン・ランダムハウスのオーナー、AIによる収益拡大を目指す",
+   "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+   "summary": "ベルテルスマンの退任CEOトーマス・ラーベ氏は、このテクノロジーが大幅なコスト削減をもたらすと期待している",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T14:00:20+09:00",
+   "lang": "en",
+   "title_orig": "Penguin Random House owner targets AI earnings boost"
+  },
+  {
+   "title": "欧米ブランドは中国の新たな現実に直面している",
+   "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+   "summary": "多国籍企業は国内競争の激化、経済の低迷、そしてはるかに目の肥えた顧客と格闘している",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T14:00:10+09:00",
+   "lang": "en",
+   "title_orig": "Western brands confront new reality in China"
+  },
+  {
+   "title": "ブリュッセルはAI時代に向けてEUの著作権法を刷新する予定",
+   "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+   "summary": "欧州委員会は、出版社、ミュージシャン、その他の権利所有者が公正な取引を確実に受けられるようにするため、欧州連合の法律の見直しを計画している",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T14:00:10+09:00",
+   "lang": "en",
+   "title_orig": "Brussels set to shake up EU copyright laws for the age of AI"
+  },
+  {
+   "title": "トランプ大統領、イラン戦争復活に遺産を残す",
+   "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+   "summary": "大統領、民主党が国会議事堂で政権を握るまでの数日間、新たな全面攻撃で対立に対する世論の反対を無視",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T13:08:13+09:00",
+   "lang": "en",
+   "title_orig": "Trump pins legacy on revival of Iran war"
+  },
+  {
+   "title": "議会対トランプ：戦いが始まる",
+   "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e?syn-25a6b1a6=1",
+   "summary": "イランから弾劾まで：民主党と大統領の間の差し迫った論争",
+   "source": "Financial Times",
+   "category": "海外金融",
+   "published": "2027-01-02T12:53:24+09:00",
+   "lang": "en",
+   "title_orig": "Congress vs Trump: the battle begins"
+  },
+  {
+   "title": "今を遡ること1900年前にも起きていた《異常気象》…大雨が古代日本にもたらした｢社会変化｣と｢切実な信仰心｣とは | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967167?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "2世紀､日本列島は異常気象と社会変動の波に揺れていました。大和､北部九州､吉備､出雲――各地が独自の経済圏と王権を形成しつつ､農業や交易､青銅器祭祀の変容を経て巨大墳丘墓の造営が始まります。なぜこの…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2027-01-02T12:00:00+09:00"
+  },
+  {
+   "title": "地元に｢すり寄る｣データセンター業界､住民からの反発を受けて外観変更や影響軽減に力点 | 政治・経済・投資 | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/968768?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "2026年の米中間選挙を機に､データセンター業界は地域社会からの反発という新たな壁に直面しています。",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2027-01-02T11:30:00+09:00"
+  },
+  {
+   "title": "米国とイスラエルがイランに対する新たな攻撃を開始したため、オフショア取引では原油が急騰し、ビットコインは下落した",
    "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "summary": "Crude prices spiked on offshore platforms like Hyperliquid, even though U.S. markets were closed for the New Year’s Day holiday.",
+   "summary": "米国市場が元旦休暇だったにも関わらず、ハイパーリキッドなどのオフショアプラットフォームでは原油価格が急騰した。",
    "source": "MarketWatch",
    "category": "海外金融",
-   "published": "2027-01-02T10:16:00+09:00",
-   "lang": "en"
+   "published": "2027-01-02T11:26:00+09:00",
+   "lang": "en",
+   "title_orig": "Oil jumps in offshore trading, bitcoin slides as U.S. and Israel launch new strikes on Iran"
+  },
+  {
+   "title": "部下の提出が｟締め切りギリギリ｠…｢前にも言った｣｢どうしたら｣と悩まない\"エース上司\"の行動習慣 | ライフ | 東洋経済オンライン",
+   "link": "https://toyokeizai.net/articles/-/967859?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+   "summary": "成果を認められる\"エース社員\"には､どんな行動習慣があるのでしょうか？約34万人分の膨大なデータから見えてきた､知られざる成功パターン。やり直しの仕事や部下とのやりとりを通じ､あなたはどんな成長のヒ…",
+   "source": "東洋経済オンライン",
+   "category": "経済専門メディア",
+   "published": "2027-01-02T11:00:00+09:00"
   },
   {
    "title": "｢施設に入った母は二度と帰らなかった｣ 残された姉弟が直面した\"苦い記憶\"と､壮絶な《親の死後の片付け》（再配信） | ライフ | 東洋経済オンライン",
@@ -166,13 +303,14 @@
    "published": "2027-01-02T08:15:00+09:00"
   },
   {
-   "title": "US and Israel launch new strikes on Iran as Middle East war reignites",
+   "title": "中東戦争が再燃する中、米国とイスラエルがイランへの攻撃を開始",
    "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
-   "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
+   "summary": "イラン最高指導者モジタバ・ハメネイ師が攻撃の標的となり、地域を混乱に陥れた",
    "source": "Financial Times",
    "category": "海外金融",
    "published": "2027-01-02T08:14:46+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "US and Israel launch strikes on Iran as Middle East war reignites"
   },
   {
    "title": "｢この前､話してたことだけど…｣で関係が深まる！今年こそ成婚したい人に植草美幸さんが贈る《婚活成功者のLINE習慣》 | ライフ | 東洋経済オンライン",
@@ -207,91 +345,64 @@
    "published": "2027-01-02T07:30:00+09:00"
   },
   {
-   "title": "インドア一家がまさかの白熱バトル！家族で夢中になった｢モルック｣とは？ 漫画『小林一家と今日は｢おでかけ！｣』（2） | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/967066?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "5人家族と愛犬2匹の「小林一家」が、20年ぶりに家族旅行へ出かけることに！選んだ行き先は、インドア派の一家にとって初めてのグランピング。スーパーで迷子になるお父さん、忘れ物で3度目となる出発、本気に…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2027-01-02T07:15:00+09:00"
-  },
-  {
-   "title": "中央分離帯で寝る家族､デング熱で死にかけ…インドに13年住む42歳男性が見た\"衝撃の日常\"と｢生涯の大親友｣に出会うまで | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968581?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "異国情緒あふれるインドの屋台や日常を､圧倒的なリアリティで届けるYouTubeチャンネル｢今日ヤバイ奴に会った｣。運営者･坪和寛久さんの視点を通して､戸惑いや驚き､そして現地の人々の優しさを切り取り…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2027-01-02T07:00:00+09:00"
-  },
-  {
-   "title": "ADHDと診断､日本では｢生きづらかった｣男性がインドで覚醒…登録者73万人の人気YouTuberになった《数奇な逆転半生》 | ライフ | 東洋経済オンライン",
-   "link": "https://toyokeizai.net/articles/-/968580?utm_source=rss&utm_medium=http&utm_campaign=link_back",
-   "summary": "インドでの生活や熱気ある屋台の様子を配信する人気チャンネル｢今日ヤバイ奴に会った｣。配信者の坪和寛久さんは､かつて日本社会に居場所を見いだせずにいました。しかし､異国での出会いと体験を経て人生を大転…",
-   "source": "東洋経済オンライン",
-   "category": "経済専門メディア",
-   "published": "2027-01-02T07:00:00+09:00"
-  },
-  {
-   "title": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
-   "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-   "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-02T06:57:45+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "title": "私の夫には2人の子供がいます。彼らは彼の65万ドルの401(k)の分け前を受け取るべきでしょうか?",
    "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-   "summary": "“After we married, we both started saving for retirement.”",
+   "summary": "「結婚後、私たちは二人とも退職後の生活に備えて貯蓄を始めました。」",
    "source": "MarketWatch",
    "category": "海外金融",
    "published": "2027-01-02T05:30:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "My husband has two kids. Should they get a share of his $650,000 401(k)?"
   },
   {
-   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "title": "税損売りに押されて魅力的に見える6銘柄",
    "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
-   "summary": "January can be a good time for investors to get healthy discounts on quality stocks",
+   "summary": "1月は投資家にとって優良株を大幅な割引で手に入れるのに良い時期になる可能性がある",
    "source": "MarketWatch",
    "category": "海外金融",
    "published": "2027-01-02T03:04:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "6 stocks that look attractive because they are beaten down by tax-loss selling"
   },
   {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "title": "「8年間の拷問だった」：姉は両親の180万ドルの財産を空にしてしまいました。彼女はそれをいとも簡単にやってのけた。",
    "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "summary": "“She had unmonitored access to their entire estate but denied taking anything.”",
+   "summary": "「彼女は彼らの財産全体に監視されていない状態でアクセスしていましたが、何も持ち出していないと否定しました。」",
    "source": "MarketWatch",
    "category": "海外金融",
    "published": "2027-01-02T03:00:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily."
   },
   {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "title": "「これで夜も眠れなくなります」: 不正な AI エージェントが私の銀行口座と貯蓄を空にする可能性はあるでしょうか?",
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "summary": "国家安全保障局は、AIの自己改善能力が現在の安全保障を圧倒する可能性があると警告した。",
    "source": "MarketWatch",
    "category": "海外金融",
    "published": "2027-01-02T02:45:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?"
   },
   {
-   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "title": "「この機会を無駄にしたくない」: 私は 85 万ドルの IRA を相続しました。 5%で30万ドルの住宅ローンを組んでいます。私はそれを返済しますか？",
    "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-   "summary": "“This is a luxury problem, I know.”",
+   "summary": "「これは贅沢な問題だとわかっています。」",
    "source": "MarketWatch",
    "category": "海外金融",
    "published": "2027-01-02T02:22:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?"
   },
   {
-   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "title": "ウォーレン・バフェットは、あなたの富を増やすための3つの「魔法の豆」を発見しました。それらはとても貴重なものだと思います。",
    "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-   "summary": "The Oracle of Omaha famously liked fast food, but he took a slow approach to finance.",
+   "summary": "オマハのオラクルはファストフードが好きだったことは有名ですが、金融に関してはゆっくりとしたアプローチをとりました。",
    "source": "MarketWatch",
    "category": "海外金融",
    "published": "2027-01-02T02:15:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable."
   },
   {
    "title": "今年最も人気のあるマネタリストの手紙は、70代のウォルマート従業員からのものでした",
@@ -304,15 +415,6 @@
    "title_orig": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s"
   },
   {
-   "title": "Hakeem Jeffries calls for pause of advanced AI models",
-   "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-   "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-02T00:45:08+09:00",
-   "lang": "en"
-  },
-  {
    "title": "雪予報 全国の鉄道やフライト情報",
    "link": "https://news.yahoo.co.jp/pickup/6608501?source=rss",
    "summary": "最新の鉄道運行情報、フライト情報。災害による交通機関への影響を確認。",
@@ -321,31 +423,14 @@
    "published": "2027-01-01T23:31:10+09:00"
   },
   {
-   "title": "Trump, Cuba and a recipe for global conflict",
-   "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
-   "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-01T23:19:19+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
-   "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
-   "summary": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-01T21:30:09+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO",
+   "title": "アメリカ全土の地元銀行が次期CEO探しに苦慮している",
    "link": "https://www.wsj.com/finance/banking/hometown-banks-across-america-are-hard-pressed-to-find-their-next-ceo-b4fd1aa2?mod=rss_markets_main",
-   "summary": "Once coveted for its celebrity-like status, the top job at many regional and community banks is losing candidates to more glamorous areas of finance.",
+   "summary": "かつてはセレブのような地位が切望されていたが、多くの地方銀行や地方銀行のトップの仕事は、候補者をより魅力的な金融分野に奪われつつある。",
    "source": "WSJ マーケット",
    "category": "海外金融",
    "published": "2027-01-01T19:30:00+09:00",
-   "lang": "en"
+   "lang": "en",
+   "title_orig": "Hometown Banks Across America Are Hard-Pressed to Find Their Next CEO"
   },
   {
    "title": "はがき120円、封書140円に　郵便料金、10月に値上げへ",
@@ -370,41 +455,6 @@
    "source": "Yahoo!経済トピックス",
    "category": "編集部厳選",
    "published": "2027-01-01T17:02:05+09:00"
-  },
-  {
-   "title": "経済3団体首脳 2027年の展望語る",
-   "link": "https://news.yahoo.co.jp/pickup/6608445?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2027-01-01T14:19:54+09:00"
-  },
-  {
-   "title": "Miami’s Cuban exiles fear another disappointment after Trump air strikes",
-   "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-   "summary": "Military action against Havana revives hopes that the island’s communist government can be overthrown",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-01T14:00:19+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-   "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-   "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-01T14:00:19+09:00",
-   "lang": "en"
-  },
-  {
-   "title": "The world in business for 2027",
-   "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-   "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
-   "source": "Financial Times",
-   "category": "海外金融",
-   "published": "2027-01-01T14:00:09+09:00",
-   "lang": "en"
   },
   {
    "title": "歴史的なオイルショックを乗り越えて世界経済はどのようにして回復したのか",
@@ -465,14 +515,6 @@
    "source": "朝日新聞 経済",
    "category": "報道機関",
    "published": "2027-01-01T09:00:00+09:00"
-  },
-  {
-   "title": "郵便料金値上げ方針 はがき120円",
-   "link": "https://news.yahoo.co.jp/pickup/6608406?source=rss",
-   "summary": "",
-   "source": "Yahoo!経済トピックス",
-   "category": "編集部厳選",
-   "published": "2027-01-01T08:36:33+09:00"
   },
   {
    "title": "カナダは緊急時の現金を隠しておくよう勧告した。その後、銀行への記録的なダッシュが始まりました。",
@@ -573,14 +615,6 @@
    "published": "2026-12-31T19:06:23+09:00"
   },
   {
-   "title": "グーグルに不正アクセス、「ジェミニ」のコード流出　顧客情報は無事",
-   "link": "https://www.asahi.com/articles/ASVD01343VD0SFVU3FYM.html?ref=rss",
-   "summary": "",
-   "source": "朝日新聞 経済",
-   "category": "報道機関",
-   "published": "2026-12-31T13:00:00+09:00"
-  },
-  {
    "title": "このアジアの小さな国は、観光客をエアタクシーで飛ばす最初の国家になる予定だ",
    "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
    "summary": "中国の航空タクシー会社イーハンは水曜日、中国国外では初めてスリランカから航空運行管理者の資格を取得した。",
@@ -633,22 +667,6 @@
    "source": "財務省",
    "category": "公的機関",
    "published": "2026-12-30T19:00:00+09:00"
-  },
-  {
-   "title": "創業以来「寄付額の前年割れゼロ」　さとふる流「物価高でも売れる」返礼品開発の極意",
-   "link": "https://www.itmedia.co.jp/business/articles/2612/30/news013.html",
-   "summary": "物価高で実質消費が落ち込み、2027年4月には飲食料品の消費税率1％への引き下げも控える中、企業には「安さ以外で選ばれる商品開発」が求められている。2014年の創業以来、寄付額の前年割れゼロを続ける「さとふる」は、人気1位の「厚切り塩だれ牛タン」を生んだ専門部署「お礼品開発グループ」を設置した。「特定の取引先を担当しない」からこそ貫ける寄付者目線の開発と、受発注・物流まで一体で担う組織連携の極意に",
-   "source": "ITmedia ビジネス",
-   "category": "経済専門メディア",
-   "published": "2026-12-30T11:30:00+09:00"
-  },
-  {
-   "title": "決済動向（11月）",
-   "link": "http://www.boj.or.jp/statistics/set/kess/release/2026/kess2611.pdf",
-   "summary": "",
-   "source": "日本銀行",
-   "category": "公的機関",
-   "published": "2026-12-30T11:00:00+09:00"
   }
  ]
 }
